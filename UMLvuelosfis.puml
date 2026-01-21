@@ -1,0 +1,126 @@
+@startuml
+
+'        APLICACIÓN
+
+
+class VuelosFIS {
+  +main() : void
+  +iniciarAplicacion() : void
+}
+
+'        MODELO
+
+
+class Usuario <<entity>> {
+  -idUsuario : int
+  -nombre : String
+  -correo : String
+  -contrasena : String
+}
+
+class Vuelo <<entity>> {
+  -codigoVuelo : String
+  -fecha : String
+  -horaSalida : String
+  -horaLlegada : String
+  -precio : double
+  -estado : String
+}
+
+class Ruta <<entity>> {
+  -origen : String
+  -destino : String
+  -duracion : String
+}
+
+class Avion <<entity>> {
+  -codigoAvion : String
+  -modelo : String
+  -capacidad : int
+}
+
+class Asiento <<entity>> {
+  -numero : int
+  -tipo : String
+  -disponible : boolean
+}
+
+class Reserva <<entity>> {
+  -codigoReserva : String
+  -fechaReserva : String
+  -estado : String
+}
+
+
+'        CONTROLADORES
+
+
+class LoginController <<controller>> {
+  +validarUsuario() : boolean
+}
+
+class VueloController <<controller>> {
+  +listarVuelos() : List<Vuelo>
+}
+
+class ReservaController <<controller>> {
+  +crearReserva() : Reserva
+  +confirmarReserva() : void
+  +obtenerHistorial(usuario : Usuario) : List<Reserva>
+}
+
+'        INTERFACES GRÁFICAS
+
+
+class LoginView <<boundary>> {
+  +mostrar() : void
+}
+
+class ListaVuelosView <<boundary>> {
+  +mostrarVuelos() : void
+}
+
+class SeleccionAsientosView <<boundary>> {
+  +mostrarAsientos() : void
+}
+
+class ConfirmacionReservaView <<boundary>> {
+  +mostrarResumen() : void
+}
+
+class HistorialReservasView <<boundary>> {
+  +mostrarHistorial() : void
+}
+
+
+'        RELACIONES MODELO
+
+
+Usuario "1" -- "0..*" Reserva
+Reserva "1" -- "1" Vuelo
+Vuelo "1" -- "1" Ruta
+Vuelo "1" -- "1" Avion
+Avion "1" -- "1..*" Asiento
+Reserva "1" -- "1..*" Asiento
+
+
+'        MVC
+
+
+LoginView --> LoginController
+ListaVuelosView --> VueloController
+SeleccionAsientosView --> ReservaController
+ConfirmacionReservaView --> ReservaController
+HistorialReservasView --> ReservaController
+
+LoginController --> Usuario
+VueloController --> Vuelo
+ReservaController --> Reserva
+ReservaController --> Usuario
+
+       ' APP PRINCIPAL
+VuelosFIS --> LoginView
+VuelosFIS --> LoginController
+VuelosFIS --> HistorialReservasView
+
+@enduml

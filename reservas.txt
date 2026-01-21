@@ -1,0 +1,6 @@
+
+Manuel Lopez;VU40;2;5A 5B;Guayaquil -> Quito;410.0
+Damaris Cruz;VU40;1;6B;Guayaquil -> Quito;230.0
+Cesar Santamaria;VU7;4;1A 1B 2A 2B;Quito -> Santiago;3188.0
+Cesar Santamaria;VU11;3;1A 3B 5B;Quito -> Buenos Aires;1618.0
+Cesar Santamaria;VU4;1;1A;Quito -> Bogotá;714.0

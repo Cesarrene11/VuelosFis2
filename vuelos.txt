@@ -1,0 +1,777 @@
+VU1;2/2/2026;6:07 AM;9:07 AM;196.0;Quito;Guayaquil;3h;Boeing 747;151
+VU2;3/3/2026;7:14 AM;10:14 AM;197.0;Quito;Guayaquil;3h;Airbus A320;152
+VU3;4/4/2026;8:21 AM;11:21 AM;198.0;Quito;Guayaquil;3h;Embraer 190;153
+VU4;5/5/2026;9:28 AM;1:28 PM;214.0;Quito;Bogotá;4h;Boeing 737;154
+VU5;6/6/2026;10:35 AM;2:35 PM;215.0;Quito;Bogotá;4h;Boeing 747;155
+VU6;7/7/2026;11:42 AM;3:42 PM;216.0;Quito;Bogotá;4h;Airbus A320;156
+VU7;8/8/2026;12:49 PM;6:49 PM;247.0;Quito;Santiago;6h;Embraer 190;157
+VU8;9/9/2026;1:56 PM;7:56 PM;248.0;Quito;Santiago;6h;Boeing 737;158
+VU9;10/10/2026;2:03 PM;8:03 PM;249.0;Quito;Santiago;6h;Boeing 747;159
+VU10;11/11/2026;3:10 PM;10:10 PM;255.0;Quito;Buenos Aires;7h;Airbus A320;160
+VU11;12/12/2026;4:17 PM;11:17 PM;256.0;Quito;Buenos Aires;7h;Embraer 190;161
+VU12;13/2/2026;5:24 PM;12:24 AM;257.0;Quito;Buenos Aires;7h;Boeing 737;162
+VU13;14/3/2026;6:31 PM;3:31 AM;288.0;Quito;São Paulo;9h;Boeing 747;163
+VU14;15/1/2026;7:38 PM;4:38 AM;289.0;Quito;São Paulo;9h;Airbus A320;164
+VU15;16/2/2026;8:45 PM;5:45 AM;290.0;Quito;São Paulo;9h;Embraer 190;165
+VU16;17/3/2026;9:52 PM;11:52 PM;306.0;Quito;Río de Janeiro;2h;Boeing 737;166
+VU17;18/1/2026;5:59 AM;7:59 AM;307.0;Quito;Río de Janeiro;2h;Boeing 747;167
+VU18;19/2/2026;6:06 AM;8:06 AM;308.0;Quito;Río de Janeiro;2h;Airbus A320;168
+VU19;20/3/2026;7:13 AM;11:13 AM;339.0;Quito;Cancún;4h;Embraer 190;169
+VU20;21/1/2026;8:20 AM;12:20 PM;330.0;Quito;Cancún;4h;Boeing 737;170
+VU21;22/2/2026;9:27 AM;1:27 PM;331.0;Quito;Cancún;4h;Boeing 747;171
+VU22;23/3/2026;10:34 AM;3:34 PM;347.0;Quito;Miami;5h;Airbus A320;172
+VU23;24/4/2026;11:41 AM;4:41 PM;348.0;Quito;Miami;5h;Embraer 190;173
+VU24;25/5/2026;12:48 PM;5:48 PM;349.0;Quito;Miami;5h;Boeing 737;174
+VU25;26/6/2026;1:55 PM;8:55 PM;380.0;Quito;New York;7h;Boeing 747;175
+VU26;27/7/2026;2:02 PM;9:02 PM;381.0;Quito;New York;7h;Airbus A320;176
+VU27;28/8/2026;3:09 PM;10:09 PM;382.0;Quito;New York;7h;Embraer 190;177
+VU28;1/9/2026;4:16 PM;12:16 AM;398.0;Quito;Los Ángeles;8h;Boeing 737;178
+VU29;2/10/2026;5:23 PM;1:23 AM;399.0;Quito;Los Ángeles;8h;Boeing 747;179
+VU30;3/11/2026;6:30 PM;2:30 AM;390.0;Quito;Los Ángeles;8h;Airbus A320;180
+VU31;4/12/2026;7:37 PM;9:37 PM;421.0;Quito;Barcelona;2h;Embraer 190;181
+VU32;5/2/2026;8:44 PM;10:44 PM;422.0;Quito;Barcelona;2h;Boeing 737;182
+VU33;6/3/2026;9:51 PM;11:51 PM;423.0;Quito;Barcelona;2h;Boeing 747;183
+VU34;7/1/2026;5:58 AM;8:58 AM;439.0;Quito;París;3h;Airbus A320;184
+VU35;8/2/2026;6:05 AM;9:05 AM;440.0;Quito;París;3h;Embraer 190;185
+VU36;9/3/2026;7:12 AM;10:12 AM;441.0;Quito;París;3h;Boeing 737;186
+VU37;10/1/2026;8:19 AM;1:19 PM;472.0;Quito;Toronto;5h;Boeing 747;187
+VU38;11/2/2026;9:26 AM;2:26 PM;473.0;Quito;Toronto;5h;Airbus A320;188
+VU39;12/3/2026;10:33 AM;3:33 PM;474.0;Quito;Toronto;5h;Embraer 190;189
+VU40;13/1/2026;11:40 AM;1:40 PM;180.0;Guayaquil;Quito;2h;Boeing 737;190
+VU41;14/2/2026;12:47 PM;2:47 PM;181.0;Guayaquil;Quito;2h;Boeing 747;191
+VU42;15/3/2026;1:54 PM;3:54 PM;182.0;Guayaquil;Quito;2h;Airbus A320;192
+VU43;16/4/2026;2:01 PM;7:01 PM;228.0;Guayaquil;Lima;5h;Embraer 190;193
+VU44;17/5/2026;3:08 PM;8:08 PM;229.0;Guayaquil;Lima;5h;Boeing 737;194
+VU45;18/6/2026;4:15 PM;9:15 PM;230.0;Guayaquil;Lima;5h;Boeing 747;195
+VU46;19/7/2026;5:22 PM;11:22 PM;246.0;Guayaquil;Santiago;6h;Airbus A320;196
+VU47;20/8/2026;6:29 PM;12:29 AM;247.0;Guayaquil;Santiago;6h;Embraer 190;197
+VU48;21/9/2026;7:36 PM;1:36 AM;248.0;Guayaquil;Santiago;6h;Boeing 737;198
+VU49;22/10/2026;8:43 PM;4:43 AM;279.0;Guayaquil;Montevideo;8h;Boeing 747;199
+VU50;23/11/2026;9:50 PM;5:50 AM;270.0;Guayaquil;Montevideo;8h;Airbus A320;150
+VU51;24/12/2026;5:57 AM;1:57 PM;271.0;Guayaquil;Montevideo;8h;Embraer 190;151
+VU52;25/2/2026;6:04 AM;3:04 PM;287.0;Guayaquil;São Paulo;9h;Boeing 737;152
+VU53;26/3/2026;7:11 AM;4:11 PM;288.0;Guayaquil;São Paulo;9h;Boeing 747;153
+VU54;27/1/2026;8:18 AM;5:18 PM;289.0;Guayaquil;São Paulo;9h;Airbus A320;154
+VU55;28/2/2026;9:25 AM;12:25 PM;320.0;Guayaquil;Ciudad de México;3h;Embraer 190;155
+VU56;1/3/2026;10:32 AM;1:32 PM;321.0;Guayaquil;Ciudad de México;3h;Boeing 737;156
+VU57;2/1/2026;11:39 AM;2:39 PM;322.0;Guayaquil;Ciudad de México;3h;Boeing 747;157
+VU58;3/2/2026;12:46 PM;4:46 PM;338.0;Guayaquil;Cancún;4h;Airbus A320;158
+VU59;4/3/2026;1:53 PM;5:53 PM;339.0;Guayaquil;Cancún;4h;Embraer 190;159
+VU60;5/1/2026;2:00 PM;6:00 PM;330.0;Guayaquil;Cancún;4h;Boeing 737;160
+VU61;6/2/2026;3:07 PM;9:07 PM;361.0;Guayaquil;Orlando;6h;Boeing 747;161
+VU62;7/3/2026;4:14 PM;10:14 PM;362.0;Guayaquil;Orlando;6h;Airbus A320;162
+VU63;8/4/2026;5:21 PM;11:21 PM;363.0;Guayaquil;Orlando;6h;Embraer 190;163
+VU64;9/5/2026;6:28 PM;1:28 AM;379.0;Guayaquil;New York;7h;Boeing 737;164
+VU65;10/6/2026;7:35 PM;2:35 AM;380.0;Guayaquil;New York;7h;Boeing 747;165
+VU66;11/7/2026;8:42 PM;3:42 AM;381.0;Guayaquil;New York;7h;Airbus A320;166
+VU67;12/8/2026;9:49 PM;6:49 AM;412.0;Guayaquil;Madrid;9h;Embraer 190;167
+VU68;13/9/2026;5:56 AM;2:56 PM;413.0;Guayaquil;Madrid;9h;Boeing 737;168
+VU69;14/10/2026;6:03 AM;3:03 PM;414.0;Guayaquil;Madrid;9h;Boeing 747;169
+VU70;15/11/2026;7:10 AM;9:10 AM;420.0;Guayaquil;Barcelona;2h;Airbus A320;170
+VU71;16/12/2026;8:17 AM;10:17 AM;421.0;Guayaquil;Barcelona;2h;Embraer 190;171
+VU72;17/2/2026;9:24 AM;11:24 AM;422.0;Guayaquil;Barcelona;2h;Boeing 737;172
+VU73;18/3/2026;10:31 AM;2:31 PM;453.0;Guayaquil;Ámsterdam;4h;Boeing 747;173
+VU74;19/1/2026;11:38 AM;3:38 PM;454.0;Guayaquil;Ámsterdam;4h;Airbus A320;174
+VU75;20/2/2026;12:45 PM;4:45 PM;455.0;Guayaquil;Ámsterdam;4h;Embraer 190;175
+VU76;21/3/2026;1:52 PM;6:52 PM;471.0;Guayaquil;Toronto;5h;Boeing 737;176
+VU77;22/1/2026;2:59 PM;7:59 PM;472.0;Guayaquil;Toronto;5h;Boeing 747;177
+VU78;23/2/2026;3:06 PM;8:06 PM;473.0;Guayaquil;Toronto;5h;Airbus A320;178
+VU79;24/3/2026;4:13 PM;6:13 PM;189.0;Bogotá;Quito;2h;Embraer 190;179
+VU80;25/1/2026;5:20 PM;7:20 PM;180.0;Bogotá;Quito;2h;Boeing 737;180
+VU81;26/2/2026;6:27 PM;8:27 PM;181.0;Bogotá;Quito;2h;Boeing 747;181
+VU82;27/3/2026;7:34 PM;12:34 AM;227.0;Bogotá;Lima;5h;Airbus A320;182
+VU83;28/4/2026;8:41 PM;1:41 AM;228.0;Bogotá;Lima;5h;Embraer 190;183
+VU84;1/5/2026;9:48 PM;2:48 AM;229.0;Bogotá;Lima;5h;Boeing 737;184
+VU85;2/6/2026;5:55 AM;12:55 PM;260.0;Bogotá;Buenos Aires;7h;Boeing 747;185
+VU86;3/7/2026;6:02 AM;1:02 PM;261.0;Bogotá;Buenos Aires;7h;Airbus A320;186
+VU87;4/8/2026;7:09 AM;2:09 PM;262.0;Bogotá;Buenos Aires;7h;Embraer 190;187
+VU88;5/9/2026;8:16 AM;4:16 PM;278.0;Bogotá;Montevideo;8h;Boeing 737;188
+VU89;6/10/2026;9:23 AM;5:23 PM;279.0;Bogotá;Montevideo;8h;Boeing 747;189
+VU90;7/11/2026;10:30 AM;6:30 PM;270.0;Bogotá;Montevideo;8h;Airbus A320;190
+VU91;8/12/2026;11:37 AM;1:37 PM;301.0;Bogotá;Río de Janeiro;2h;Embraer 190;191
+VU92;9/2/2026;12:44 PM;2:44 PM;302.0;Bogotá;Río de Janeiro;2h;Boeing 737;192
+VU93;10/3/2026;1:51 PM;3:51 PM;303.0;Bogotá;Río de Janeiro;2h;Boeing 747;193
+VU94;11/1/2026;2:58 PM;5:58 PM;319.0;Bogotá;Ciudad de México;3h;Airbus A320;194
+VU95;12/2/2026;3:05 PM;6:05 PM;320.0;Bogotá;Ciudad de México;3h;Embraer 190;195
+VU96;13/3/2026;4:12 PM;7:12 PM;321.0;Bogotá;Ciudad de México;3h;Boeing 737;196
+VU97;14/1/2026;5:19 PM;10:19 PM;352.0;Bogotá;Miami;5h;Boeing 747;197
+VU98;15/2/2026;6:26 PM;11:26 PM;353.0;Bogotá;Miami;5h;Airbus A320;198
+VU99;16/3/2026;7:33 PM;12:33 AM;354.0;Bogotá;Miami;5h;Embraer 190;199
+VU100;17/1/2026;8:40 PM;2:40 AM;360.0;Bogotá;Orlando;6h;Boeing 737;150
+VU101;18/2/2026;9:47 PM;3:47 AM;361.0;Bogotá;Orlando;6h;Boeing 747;151
+VU102;19/3/2026;5:54 AM;11:54 AM;362.0;Bogotá;Orlando;6h;Airbus A320;152
+VU103;20/4/2026;6:01 AM;2:01 PM;393.0;Bogotá;Los Ángeles;8h;Embraer 190;153
+VU104;21/5/2026;7:08 AM;3:08 PM;394.0;Bogotá;Los Ángeles;8h;Boeing 737;154
+VU105;22/6/2026;8:15 AM;4:15 PM;395.0;Bogotá;Los Ángeles;8h;Boeing 747;155
+VU106;23/7/2026;9:22 AM;6:22 PM;411.0;Bogotá;Madrid;9h;Airbus A320;156
+VU107;24/8/2026;10:29 AM;7:29 PM;412.0;Bogotá;Madrid;9h;Embraer 190;157
+VU108;25/9/2026;11:36 AM;8:36 PM;413.0;Bogotá;Madrid;9h;Boeing 737;158
+VU109;26/10/2026;12:43 PM;3:43 PM;444.0;Bogotá;París;3h;Boeing 747;159
+VU110;27/11/2026;1:50 PM;4:50 PM;435.0;Bogotá;París;3h;Airbus A320;160
+VU111;28/12/2026;2:57 PM;5:57 PM;436.0;Bogotá;París;3h;Embraer 190;161
+VU112;1/2/2026;3:04 PM;7:04 PM;452.0;Bogotá;Ámsterdam;4h;Boeing 737;162
+VU113;2/3/2026;4:11 PM;8:11 PM;453.0;Bogotá;Ámsterdam;4h;Boeing 747;163
+VU114;3/1/2026;5:18 PM;9:18 PM;454.0;Bogotá;Ámsterdam;4h;Airbus A320;164
+VU115;4/2/2026;6:25 PM;9:25 PM;200.0;Lima;Guayaquil;3h;Embraer 190;165
+VU116;5/3/2026;7:32 PM;10:32 PM;201.0;Lima;Guayaquil;3h;Boeing 737;166
+VU117;6/1/2026;8:39 PM;11:39 PM;202.0;Lima;Guayaquil;3h;Boeing 747;167
+VU118;7/2/2026;9:46 PM;1:46 AM;218.0;Lima;Bogotá;4h;Airbus A320;168
+VU119;8/3/2026;5:53 AM;9:53 AM;219.0;Lima;Bogotá;4h;Embraer 190;169
+VU120;9/1/2026;6:00 AM;10:00 AM;210.0;Lima;Bogotá;4h;Boeing 737;170
+VU121;10/2/2026;7:07 AM;1:07 PM;241.0;Lima;Santiago;6h;Boeing 747;171
+VU122;11/3/2026;8:14 AM;2:14 PM;242.0;Lima;Santiago;6h;Airbus A320;172
+VU123;12/4/2026;9:21 AM;3:21 PM;243.0;Lima;Santiago;6h;Embraer 190;173
+VU124;13/5/2026;10:28 AM;5:28 PM;259.0;Lima;Buenos Aires;7h;Boeing 737;174
+VU125;14/6/2026;11:35 AM;6:35 PM;260.0;Lima;Buenos Aires;7h;Boeing 747;175
+VU126;15/7/2026;12:42 PM;7:42 PM;261.0;Lima;Buenos Aires;7h;Airbus A320;176
+VU127;16/8/2026;1:49 PM;10:49 PM;292.0;Lima;São Paulo;9h;Embraer 190;177
+VU128;17/9/2026;2:56 PM;11:56 PM;293.0;Lima;São Paulo;9h;Boeing 737;178
+VU129;18/10/2026;3:03 PM;12:03 AM;294.0;Lima;São Paulo;9h;Boeing 747;179
+VU130;19/11/2026;4:10 PM;6:10 PM;300.0;Lima;Río de Janeiro;2h;Airbus A320;180
+VU131;20/12/2026;5:17 PM;7:17 PM;301.0;Lima;Río de Janeiro;2h;Embraer 190;181
+VU132;21/2/2026;6:24 PM;8:24 PM;302.0;Lima;Río de Janeiro;2h;Boeing 737;182
+VU133;22/3/2026;7:31 PM;11:31 PM;333.0;Lima;Cancún;4h;Boeing 747;183
+VU134;23/1/2026;8:38 PM;12:38 AM;334.0;Lima;Cancún;4h;Airbus A320;184
+VU135;24/2/2026;9:45 PM;1:45 AM;335.0;Lima;Cancún;4h;Embraer 190;185
+VU136;25/3/2026;5:52 AM;10:52 AM;351.0;Lima;Miami;5h;Boeing 737;186
+VU137;26/1/2026;6:59 AM;11:59 AM;352.0;Lima;Miami;5h;Boeing 747;187
+VU138;27/2/2026;7:06 AM;12:06 PM;353.0;Lima;Miami;5h;Airbus A320;188
+VU139;28/3/2026;8:13 AM;3:13 PM;384.0;Lima;New York;7h;Embraer 190;189
+VU140;1/1/2026;9:20 AM;4:20 PM;375.0;Lima;New York;7h;Boeing 737;190
+VU141;2/2/2026;10:27 AM;5:27 PM;376.0;Lima;New York;7h;Boeing 747;191
+VU142;3/3/2026;11:34 AM;7:34 PM;392.0;Lima;Los Ángeles;8h;Airbus A320;192
+VU143;4/4/2026;12:41 PM;8:41 PM;393.0;Lima;Los Ángeles;8h;Embraer 190;193
+VU144;5/5/2026;1:48 PM;9:48 PM;394.0;Lima;Los Ángeles;8h;Boeing 737;194
+VU145;6/6/2026;2:55 PM;4:55 PM;425.0;Lima;Barcelona;2h;Boeing 747;195
+VU146;7/7/2026;3:02 PM;5:02 PM;426.0;Lima;Barcelona;2h;Airbus A320;196
+VU147;8/8/2026;4:09 PM;6:09 PM;427.0;Lima;Barcelona;2h;Embraer 190;197
+VU148;9/9/2026;5:16 PM;8:16 PM;443.0;Lima;París;3h;Boeing 737;198
+VU149;10/10/2026;6:23 PM;9:23 PM;444.0;Lima;París;3h;Boeing 747;199
+VU150;11/11/2026;7:30 PM;10:30 PM;435.0;Lima;París;3h;Airbus A320;150
+VU151;12/12/2026;8:37 PM;1:37 AM;466.0;Lima;Toronto;5h;Embraer 190;151
+VU152;13/2/2026;9:44 PM;2:44 AM;467.0;Lima;Toronto;5h;Boeing 737;152
+VU153;14/3/2026;5:51 AM;10:51 AM;468.0;Lima;Toronto;5h;Boeing 747;153
+VU154;15/1/2026;6:58 AM;8:58 AM;184.0;Santiago;Quito;2h;Airbus A320;154
+VU155;16/2/2026;7:05 AM;9:05 AM;185.0;Santiago;Quito;2h;Embraer 190;155
+VU156;17/3/2026;8:12 AM;10:12 AM;186.0;Santiago;Quito;2h;Boeing 737;156
+VU157;18/1/2026;9:19 AM;12:19 PM;202.0;Santiago;Guayaquil;3h;Boeing 747;157
+VU158;19/2/2026;10:26 AM;1:26 PM;203.0;Santiago;Guayaquil;3h;Airbus A320;158
+VU159;20/3/2026;11:33 AM;2:33 PM;204.0;Santiago;Guayaquil;3h;Embraer 190;159
+VU160;21/1/2026;12:40 PM;5:40 PM;225.0;Santiago;Lima;5h;Boeing 737;160
+VU161;22/2/2026;1:47 PM;6:47 PM;226.0;Santiago;Lima;5h;Boeing 747;161
+VU162;23/3/2026;2:54 PM;7:54 PM;227.0;Santiago;Lima;5h;Airbus A320;162
+VU163;24/4/2026;3:01 PM;11:01 PM;273.0;Santiago;Montevideo;8h;Embraer 190;163
+VU164;25/5/2026;4:08 PM;12:08 AM;274.0;Santiago;Montevideo;8h;Boeing 737;164
+VU165;26/6/2026;5:15 PM;1:15 AM;275.0;Santiago;Montevideo;8h;Boeing 747;165
+VU166;27/7/2026;6:22 PM;3:22 AM;291.0;Santiago;São Paulo;9h;Airbus A320;166
+VU167;28/8/2026;7:29 PM;4:29 AM;292.0;Santiago;São Paulo;9h;Embraer 190;167
+VU168;1/9/2026;8:36 PM;5:36 AM;293.0;Santiago;São Paulo;9h;Boeing 737;168
+VU169;2/10/2026;9:43 PM;12:43 AM;324.0;Santiago;Ciudad de México;3h;Boeing 747;169
+VU170;3/11/2026;5:50 AM;8:50 AM;315.0;Santiago;Ciudad de México;3h;Airbus A320;170
+VU171;4/12/2026;6:57 AM;9:57 AM;316.0;Santiago;Ciudad de México;3h;Embraer 190;171
+VU172;5/2/2026;7:04 AM;11:04 AM;332.0;Santiago;Cancún;4h;Boeing 737;172
+VU173;6/3/2026;8:11 AM;12:11 PM;333.0;Santiago;Cancún;4h;Boeing 747;173
+VU174;7/1/2026;9:18 AM;1:18 PM;334.0;Santiago;Cancún;4h;Airbus A320;174
+VU175;8/2/2026;10:25 AM;4:25 PM;365.0;Santiago;Orlando;6h;Embraer 190;175
+VU176;9/3/2026;11:32 AM;5:32 PM;366.0;Santiago;Orlando;6h;Boeing 737;176
+VU177;10/1/2026;12:39 PM;6:39 PM;367.0;Santiago;Orlando;6h;Boeing 747;177
+VU178;11/2/2026;1:46 PM;8:46 PM;383.0;Santiago;New York;7h;Airbus A320;178
+VU179;12/3/2026;2:53 PM;9:53 PM;384.0;Santiago;New York;7h;Embraer 190;179
+VU180;13/1/2026;3:00 PM;10:00 PM;375.0;Santiago;New York;7h;Boeing 737;180
+VU181;14/2/2026;4:07 PM;1:07 AM;406.0;Santiago;Madrid;9h;Boeing 747;181
+VU182;15/3/2026;5:14 PM;2:14 AM;407.0;Santiago;Madrid;9h;Airbus A320;182
+VU183;16/4/2026;6:21 PM;3:21 AM;408.0;Santiago;Madrid;9h;Embraer 190;183
+VU184;17/5/2026;7:28 PM;9:28 PM;424.0;Santiago;Barcelona;2h;Boeing 737;184
+VU185;18/6/2026;8:35 PM;10:35 PM;425.0;Santiago;Barcelona;2h;Boeing 747;185
+VU186;19/7/2026;9:42 PM;11:42 PM;426.0;Santiago;Barcelona;2h;Airbus A320;186
+VU187;20/8/2026;5:49 AM;9:49 AM;457.0;Santiago;Ámsterdam;4h;Embraer 190;187
+VU188;21/9/2026;6:56 AM;10:56 AM;458.0;Santiago;Ámsterdam;4h;Boeing 737;188
+VU189;22/10/2026;7:03 AM;11:03 AM;459.0;Santiago;Ámsterdam;4h;Boeing 747;189
+VU190;23/11/2026;8:10 AM;1:10 PM;465.0;Santiago;Toronto;5h;Airbus A320;190
+VU191;24/12/2026;9:17 AM;2:17 PM;466.0;Santiago;Toronto;5h;Embraer 190;191
+VU192;25/2/2026;10:24 AM;3:24 PM;467.0;Santiago;Toronto;5h;Boeing 737;192
+VU193;26/3/2026;11:31 AM;1:31 PM;183.0;Buenos Aires;Quito;2h;Boeing 747;193
+VU194;27/1/2026;12:38 PM;2:38 PM;184.0;Buenos Aires;Quito;2h;Airbus A320;194
+VU195;28/2/2026;1:45 PM;3:45 PM;185.0;Buenos Aires;Quito;2h;Embraer 190;195
+VU196;1/3/2026;2:52 PM;6:52 PM;216.0;Buenos Aires;Bogotá;4h;Boeing 737;196
+VU197;2/1/2026;3:59 PM;7:59 PM;217.0;Buenos Aires;Bogotá;4h;Boeing 747;197
+VU198;3/2/2026;4:06 PM;8:06 PM;218.0;Buenos Aires;Bogotá;4h;Airbus A320;198
+VU199;4/3/2026;5:13 PM;10:13 PM;234.0;Buenos Aires;Lima;5h;Embraer 190;199
+VU200;5/1/2026;6:20 PM;11:20 PM;225.0;Buenos Aires;Lima;5h;Boeing 737;150
+VU201;6/2/2026;7:27 PM;12:27 AM;226.0;Buenos Aires;Lima;5h;Boeing 747;151
+VU202;7/3/2026;8:34 PM;4:34 AM;272.0;Buenos Aires;Montevideo;8h;Airbus A320;152
+VU203;8/4/2026;9:41 PM;5:41 AM;273.0;Buenos Aires;Montevideo;8h;Embraer 190;153
+VU204;9/5/2026;5:48 AM;1:48 PM;274.0;Buenos Aires;Montevideo;8h;Boeing 737;154
+VU205;10/6/2026;6:55 AM;8:55 AM;305.0;Buenos Aires;Río de Janeiro;2h;Boeing 747;155
+VU206;11/7/2026;7:02 AM;9:02 AM;306.0;Buenos Aires;Río de Janeiro;2h;Airbus A320;156
+VU207;12/8/2026;8:09 AM;10:09 AM;307.0;Buenos Aires;Río de Janeiro;2h;Embraer 190;157
+VU208;13/9/2026;9:16 AM;12:16 PM;323.0;Buenos Aires;Ciudad de México;3h;Boeing 737;158
+VU209;14/10/2026;10:23 AM;1:23 PM;324.0;Buenos Aires;Ciudad de México;3h;Boeing 747;159
+VU210;15/11/2026;11:30 AM;2:30 PM;315.0;Buenos Aires;Ciudad de México;3h;Airbus A320;160
+VU211;16/12/2026;12:37 PM;5:37 PM;346.0;Buenos Aires;Miami;5h;Embraer 190;161
+VU212;17/2/2026;1:44 PM;6:44 PM;347.0;Buenos Aires;Miami;5h;Boeing 737;162
+VU213;18/3/2026;2:51 PM;7:51 PM;348.0;Buenos Aires;Miami;5h;Boeing 747;163
+VU214;19/1/2026;3:58 PM;9:58 PM;364.0;Buenos Aires;Orlando;6h;Airbus A320;164
+VU215;20/2/2026;4:05 PM;10:05 PM;365.0;Buenos Aires;Orlando;6h;Embraer 190;165
+VU216;21/3/2026;5:12 PM;11:12 PM;366.0;Buenos Aires;Orlando;6h;Boeing 737;166
+VU217;22/1/2026;6:19 PM;2:19 AM;397.0;Buenos Aires;Los Ángeles;8h;Boeing 747;167
+VU218;23/2/2026;7:26 PM;3:26 AM;398.0;Buenos Aires;Los Ángeles;8h;Airbus A320;168
+VU219;24/3/2026;8:33 PM;4:33 AM;399.0;Buenos Aires;Los Ángeles;8h;Embraer 190;169
+VU220;25/1/2026;9:40 PM;6:40 AM;405.0;Buenos Aires;Madrid;9h;Boeing 737;170
+VU221;26/2/2026;5:47 AM;2:47 PM;406.0;Buenos Aires;Madrid;9h;Boeing 747;171
+VU222;27/3/2026;6:54 AM;3:54 PM;407.0;Buenos Aires;Madrid;9h;Airbus A320;172
+VU223;28/4/2026;7:01 AM;10:01 AM;438.0;Buenos Aires;París;3h;Embraer 190;173
+VU224;1/5/2026;8:08 AM;11:08 AM;439.0;Buenos Aires;París;3h;Boeing 737;174
+VU225;2/6/2026;9:15 AM;12:15 PM;440.0;Buenos Aires;París;3h;Boeing 747;175
+VU226;3/7/2026;10:22 AM;2:22 PM;456.0;Buenos Aires;Ámsterdam;4h;Airbus A320;176
+VU227;4/8/2026;11:29 AM;3:29 PM;457.0;Buenos Aires;Ámsterdam;4h;Embraer 190;177
+VU228;5/9/2026;12:36 PM;4:36 PM;458.0;Buenos Aires;Ámsterdam;4h;Boeing 737;178
+VU229;6/10/2026;1:43 PM;4:43 PM;204.0;Medellín;Guayaquil;3h;Boeing 747;179
+VU230;7/11/2026;2:50 PM;5:50 PM;195.0;Medellín;Guayaquil;3h;Airbus A320;180
+VU231;8/12/2026;3:57 PM;6:57 PM;196.0;Medellín;Guayaquil;3h;Embraer 190;181
+VU232;9/2/2026;4:04 PM;8:04 PM;212.0;Medellín;Bogotá;4h;Boeing 737;182
+VU233;10/3/2026;5:11 PM;9:11 PM;213.0;Medellín;Bogotá;4h;Boeing 747;183
+VU234;11/1/2026;6:18 PM;10:18 PM;214.0;Medellín;Bogotá;4h;Airbus A320;184
+VU235;12/2/2026;7:25 PM;1:25 AM;245.0;Medellín;Santiago;6h;Embraer 190;185
+VU236;13/3/2026;8:32 PM;2:32 AM;246.0;Medellín;Santiago;6h;Boeing 737;186
+VU237;14/1/2026;9:39 PM;3:39 AM;247.0;Medellín;Santiago;6h;Boeing 747;187
+VU238;15/2/2026;5:46 AM;12:46 PM;263.0;Medellín;Buenos Aires;7h;Airbus A320;188
+VU239;16/3/2026;6:53 AM;1:53 PM;264.0;Medellín;Buenos Aires;7h;Embraer 190;189
+VU240;17/1/2026;7:00 AM;2:00 PM;255.0;Medellín;Buenos Aires;7h;Boeing 737;190
+VU241;18/2/2026;8:07 AM;5:07 PM;286.0;Medellín;São Paulo;9h;Boeing 747;191
+VU242;19/3/2026;9:14 AM;6:14 PM;287.0;Medellín;São Paulo;9h;Airbus A320;192
+VU243;20/4/2026;10:21 AM;7:21 PM;288.0;Medellín;São Paulo;9h;Embraer 190;193
+VU244;21/5/2026;11:28 AM;1:28 PM;304.0;Medellín;Río de Janeiro;2h;Boeing 737;194
+VU245;22/6/2026;12:35 PM;2:35 PM;305.0;Medellín;Río de Janeiro;2h;Boeing 747;195
+VU246;23/7/2026;1:42 PM;3:42 PM;306.0;Medellín;Río de Janeiro;2h;Airbus A320;196
+VU247;24/8/2026;2:49 PM;6:49 PM;337.0;Medellín;Cancún;4h;Embraer 190;197
+VU248;25/9/2026;3:56 PM;7:56 PM;338.0;Medellín;Cancún;4h;Boeing 737;198
+VU249;26/10/2026;4:03 PM;8:03 PM;339.0;Medellín;Cancún;4h;Boeing 747;199
+VU250;27/11/2026;5:10 PM;10:10 PM;345.0;Medellín;Miami;5h;Airbus A320;150
+VU251;28/12/2026;6:17 PM;11:17 PM;346.0;Medellín;Miami;5h;Embraer 190;151
+VU252;1/2/2026;7:24 PM;12:24 AM;347.0;Medellín;Miami;5h;Boeing 737;152
+VU253;2/3/2026;8:31 PM;3:31 AM;378.0;Medellín;New York;7h;Boeing 747;153
+VU254;3/1/2026;9:38 PM;4:38 AM;379.0;Medellín;New York;7h;Airbus A320;154
+VU255;4/2/2026;5:45 AM;12:45 PM;380.0;Medellín;New York;7h;Embraer 190;155
+VU256;5/3/2026;6:52 AM;2:52 PM;396.0;Medellín;Los Ángeles;8h;Boeing 737;156
+VU257;6/1/2026;7:59 AM;3:59 PM;397.0;Medellín;Los Ángeles;8h;Boeing 747;157
+VU258;7/2/2026;8:06 AM;4:06 PM;398.0;Medellín;Los Ángeles;8h;Airbus A320;158
+VU259;8/3/2026;9:13 AM;11:13 AM;429.0;Medellín;Barcelona;2h;Embraer 190;159
+VU260;9/1/2026;10:20 AM;12:20 PM;420.0;Medellín;Barcelona;2h;Boeing 737;160
+VU261;10/2/2026;11:27 AM;1:27 PM;421.0;Medellín;Barcelona;2h;Boeing 747;161
+VU262;11/3/2026;12:34 PM;3:34 PM;437.0;Medellín;París;3h;Airbus A320;162
+VU263;12/4/2026;1:41 PM;4:41 PM;438.0;Medellín;París;3h;Embraer 190;163
+VU264;13/5/2026;2:48 PM;5:48 PM;439.0;Medellín;París;3h;Boeing 737;164
+VU265;14/6/2026;3:55 PM;8:55 PM;470.0;Medellín;Toronto;5h;Boeing 747;165
+VU266;15/7/2026;4:02 PM;9:02 PM;471.0;Medellín;Toronto;5h;Airbus A320;166
+VU267;16/8/2026;5:09 PM;10:09 PM;472.0;Medellín;Toronto;5h;Embraer 190;167
+VU268;17/9/2026;6:16 PM;8:16 PM;188.0;Cali;Quito;2h;Boeing 737;168
+VU269;18/10/2026;7:23 PM;9:23 PM;189.0;Cali;Quito;2h;Boeing 747;169
+VU270;19/11/2026;8:30 PM;10:30 PM;180.0;Cali;Quito;2h;Airbus A320;170
+VU271;20/12/2026;9:37 PM;12:37 AM;196.0;Cali;Guayaquil;3h;Embraer 190;171
+VU272;21/2/2026;5:44 AM;8:44 AM;197.0;Cali;Guayaquil;3h;Boeing 737;172
+VU273;22/3/2026;6:51 AM;9:51 AM;198.0;Cali;Guayaquil;3h;Boeing 747;173
+VU274;23/1/2026;7:58 AM;12:58 PM;229.0;Cali;Lima;5h;Airbus A320;174
+VU275;24/2/2026;8:05 AM;1:05 PM;230.0;Cali;Lima;5h;Embraer 190;175
+VU276;25/3/2026;9:12 AM;2:12 PM;231.0;Cali;Lima;5h;Boeing 737;176
+VU277;26/1/2026;10:19 AM;4:19 PM;247.0;Cali;Santiago;6h;Boeing 747;177
+VU278;27/2/2026;11:26 AM;5:26 PM;248.0;Cali;Santiago;6h;Airbus A320;178
+VU279;28/3/2026;12:33 PM;6:33 PM;249.0;Cali;Santiago;6h;Embraer 190;179
+VU280;1/1/2026;1:40 PM;9:40 PM;270.0;Cali;Montevideo;8h;Boeing 737;180
+VU281;2/2/2026;2:47 PM;10:47 PM;271.0;Cali;Montevideo;8h;Boeing 747;181
+VU282;3/3/2026;3:54 PM;11:54 PM;272.0;Cali;Montevideo;8h;Airbus A320;182
+VU283;4/4/2026;4:01 PM;1:01 AM;288.0;Cali;São Paulo;9h;Embraer 190;183
+VU284;5/5/2026;5:08 PM;2:08 AM;289.0;Cali;São Paulo;9h;Boeing 737;184
+VU285;6/6/2026;6:15 PM;3:15 AM;290.0;Cali;São Paulo;9h;Boeing 747;185
+VU286;7/7/2026;7:22 PM;10:22 PM;321.0;Cali;Ciudad de México;3h;Airbus A320;186
+VU287;8/8/2026;8:29 PM;11:29 PM;322.0;Cali;Ciudad de México;3h;Embraer 190;187
+VU288;9/9/2026;9:36 PM;12:36 AM;323.0;Cali;Ciudad de México;3h;Boeing 737;188
+VU289;10/10/2026;5:43 AM;9:43 AM;339.0;Cali;Cancún;4h;Boeing 747;189
+VU290;11/11/2026;6:50 AM;10:50 AM;330.0;Cali;Cancún;4h;Airbus A320;190
+VU291;12/12/2026;7:57 AM;11:57 AM;331.0;Cali;Cancún;4h;Embraer 190;191
+VU292;13/2/2026;8:04 AM;2:04 PM;362.0;Cali;Orlando;6h;Boeing 737;192
+VU293;14/3/2026;9:11 AM;3:11 PM;363.0;Cali;Orlando;6h;Boeing 747;193
+VU294;15/1/2026;10:18 AM;4:18 PM;364.0;Cali;Orlando;6h;Airbus A320;194
+VU295;16/2/2026;11:25 AM;6:25 PM;380.0;Cali;New York;7h;Embraer 190;195
+VU296;17/3/2026;12:32 PM;7:32 PM;381.0;Cali;New York;7h;Boeing 737;196
+VU297;18/1/2026;1:39 PM;8:39 PM;382.0;Cali;New York;7h;Boeing 747;197
+VU298;19/2/2026;2:46 PM;11:46 PM;413.0;Cali;Madrid;9h;Airbus A320;198
+VU299;20/3/2026;3:53 PM;12:53 AM;414.0;Cali;Madrid;9h;Embraer 190;199
+VU300;21/1/2026;4:00 PM;1:00 AM;405.0;Cali;Madrid;9h;Boeing 737;150
+VU301;22/2/2026;5:07 PM;7:07 PM;421.0;Cali;Barcelona;2h;Boeing 747;151
+VU302;23/3/2026;6:14 PM;8:14 PM;422.0;Cali;Barcelona;2h;Airbus A320;152
+VU303;24/4/2026;7:21 PM;9:21 PM;423.0;Cali;Barcelona;2h;Embraer 190;153
+VU304;25/5/2026;8:28 PM;12:28 AM;454.0;Cali;Ámsterdam;4h;Boeing 737;154
+VU305;26/6/2026;9:35 PM;1:35 AM;455.0;Cali;Ámsterdam;4h;Boeing 747;155
+VU306;27/7/2026;5:42 AM;9:42 AM;456.0;Cali;Ámsterdam;4h;Airbus A320;156
+VU307;28/8/2026;6:49 AM;11:49 AM;472.0;Cali;Toronto;5h;Embraer 190;157
+VU308;1/9/2026;7:56 AM;12:56 PM;473.0;Cali;Toronto;5h;Boeing 737;158
+VU309;2/10/2026;8:03 AM;1:03 PM;474.0;Cali;Toronto;5h;Boeing 747;159
+VU310;3/11/2026;9:10 AM;11:10 AM;180.0;La Paz;Quito;2h;Airbus A320;160
+VU311;4/12/2026;10:17 AM;12:17 PM;181.0;La Paz;Quito;2h;Embraer 190;161
+VU312;5/2/2026;11:24 AM;1:24 PM;182.0;La Paz;Quito;2h;Boeing 737;162
+VU313;6/3/2026;12:31 PM;4:31 PM;213.0;La Paz;Bogotá;4h;Boeing 747;163
+VU314;7/1/2026;1:38 PM;5:38 PM;214.0;La Paz;Bogotá;4h;Airbus A320;164
+VU315;8/2/2026;2:45 PM;6:45 PM;215.0;La Paz;Bogotá;4h;Embraer 190;165
+VU316;9/3/2026;3:52 PM;8:52 PM;231.0;La Paz;Lima;5h;Boeing 737;166
+VU317;10/1/2026;4:59 PM;9:59 PM;232.0;La Paz;Lima;5h;Boeing 747;167
+VU318;11/2/2026;5:06 PM;10:06 PM;233.0;La Paz;Lima;5h;Airbus A320;168
+VU319;12/3/2026;6:13 PM;1:13 AM;264.0;La Paz;Buenos Aires;7h;Embraer 190;169
+VU320;13/1/2026;7:20 PM;2:20 AM;255.0;La Paz;Buenos Aires;7h;Boeing 737;170
+VU321;14/2/2026;8:27 PM;3:27 AM;256.0;La Paz;Buenos Aires;7h;Boeing 747;171
+VU322;15/3/2026;9:34 PM;5:34 AM;272.0;La Paz;Montevideo;8h;Airbus A320;172
+VU323;16/4/2026;5:41 AM;1:41 PM;273.0;La Paz;Montevideo;8h;Embraer 190;173
+VU324;17/5/2026;6:48 AM;2:48 PM;274.0;La Paz;Montevideo;8h;Boeing 737;174
+VU325;18/6/2026;7:55 AM;9:55 AM;305.0;La Paz;Río de Janeiro;2h;Boeing 747;175
+VU326;19/7/2026;8:02 AM;10:02 AM;306.0;La Paz;Río de Janeiro;2h;Airbus A320;176
+VU327;20/8/2026;9:09 AM;11:09 AM;307.0;La Paz;Río de Janeiro;2h;Embraer 190;177
+VU328;21/9/2026;10:16 AM;1:16 PM;323.0;La Paz;Ciudad de México;3h;Boeing 737;178
+VU329;22/10/2026;11:23 AM;2:23 PM;324.0;La Paz;Ciudad de México;3h;Boeing 747;179
+VU330;23/11/2026;12:30 PM;3:30 PM;315.0;La Paz;Ciudad de México;3h;Airbus A320;180
+VU331;24/12/2026;1:37 PM;6:37 PM;346.0;La Paz;Miami;5h;Embraer 190;181
+VU332;25/2/2026;2:44 PM;7:44 PM;347.0;La Paz;Miami;5h;Boeing 737;182
+VU333;26/3/2026;3:51 PM;8:51 PM;348.0;La Paz;Miami;5h;Boeing 747;183
+VU334;27/1/2026;4:58 PM;10:58 PM;364.0;La Paz;Orlando;6h;Airbus A320;184
+VU335;28/2/2026;5:05 PM;11:05 PM;365.0;La Paz;Orlando;6h;Embraer 190;185
+VU336;1/3/2026;6:12 PM;12:12 AM;366.0;La Paz;Orlando;6h;Boeing 737;186
+VU337;2/1/2026;7:19 PM;3:19 AM;397.0;La Paz;Los Ángeles;8h;Boeing 747;187
+VU338;3/2/2026;8:26 PM;4:26 AM;398.0;La Paz;Los Ángeles;8h;Airbus A320;188
+VU339;4/3/2026;9:33 PM;5:33 AM;399.0;La Paz;Los Ángeles;8h;Embraer 190;189
+VU340;5/1/2026;5:40 AM;2:40 PM;405.0;La Paz;Madrid;9h;Boeing 737;190
+VU341;6/2/2026;6:47 AM;3:47 PM;406.0;La Paz;Madrid;9h;Boeing 747;191
+VU342;7/3/2026;7:54 AM;4:54 PM;407.0;La Paz;Madrid;9h;Airbus A320;192
+VU343;8/4/2026;8:01 AM;11:01 AM;438.0;La Paz;París;3h;Embraer 190;193
+VU344;9/5/2026;9:08 AM;12:08 PM;439.0;La Paz;París;3h;Boeing 737;194
+VU345;10/6/2026;10:15 AM;1:15 PM;440.0;La Paz;París;3h;Boeing 747;195
+VU346;11/7/2026;11:22 AM;3:22 PM;456.0;La Paz;Ámsterdam;4h;Airbus A320;196
+VU347;12/8/2026;12:29 PM;4:29 PM;457.0;La Paz;Ámsterdam;4h;Embraer 190;197
+VU348;13/9/2026;1:36 PM;5:36 PM;458.0;La Paz;Ámsterdam;4h;Boeing 737;198
+VU349;14/10/2026;2:43 PM;5:43 PM;204.0;Santa Cruz;Guayaquil;3h;Boeing 747;199
+VU350;15/11/2026;3:50 PM;6:50 PM;195.0;Santa Cruz;Guayaquil;3h;Airbus A320;150
+VU351;16/12/2026;4:57 PM;7:57 PM;196.0;Santa Cruz;Guayaquil;3h;Embraer 190;151
+VU352;17/2/2026;5:04 PM;9:04 PM;212.0;Santa Cruz;Bogotá;4h;Boeing 737;152
+VU353;18/3/2026;6:11 PM;10:11 PM;213.0;Santa Cruz;Bogotá;4h;Boeing 747;153
+VU354;19/1/2026;7:18 PM;11:18 PM;214.0;Santa Cruz;Bogotá;4h;Airbus A320;154
+VU355;20/2/2026;8:25 PM;2:25 AM;245.0;Santa Cruz;Santiago;6h;Embraer 190;155
+VU356;21/3/2026;9:32 PM;3:32 AM;246.0;Santa Cruz;Santiago;6h;Boeing 737;156
+VU357;22/1/2026;5:39 AM;11:39 AM;247.0;Santa Cruz;Santiago;6h;Boeing 747;157
+VU358;23/2/2026;6:46 AM;1:46 PM;263.0;Santa Cruz;Buenos Aires;7h;Airbus A320;158
+VU359;24/3/2026;7:53 AM;2:53 PM;264.0;Santa Cruz;Buenos Aires;7h;Embraer 190;159
+VU360;25/1/2026;8:00 AM;3:00 PM;255.0;Santa Cruz;Buenos Aires;7h;Boeing 737;160
+VU361;26/2/2026;9:07 AM;6:07 PM;286.0;Santa Cruz;São Paulo;9h;Boeing 747;161
+VU362;27/3/2026;10:14 AM;7:14 PM;287.0;Santa Cruz;São Paulo;9h;Airbus A320;162
+VU363;28/4/2026;11:21 AM;8:21 PM;288.0;Santa Cruz;São Paulo;9h;Embraer 190;163
+VU364;1/5/2026;12:28 PM;2:28 PM;304.0;Santa Cruz;Río de Janeiro;2h;Boeing 737;164
+VU365;2/6/2026;1:35 PM;3:35 PM;305.0;Santa Cruz;Río de Janeiro;2h;Boeing 747;165
+VU366;3/7/2026;2:42 PM;4:42 PM;306.0;Santa Cruz;Río de Janeiro;2h;Airbus A320;166
+VU367;4/8/2026;3:49 PM;7:49 PM;337.0;Santa Cruz;Cancún;4h;Embraer 190;167
+VU368;5/9/2026;4:56 PM;8:56 PM;338.0;Santa Cruz;Cancún;4h;Boeing 737;168
+VU369;6/10/2026;5:03 PM;9:03 PM;339.0;Santa Cruz;Cancún;4h;Boeing 747;169
+VU370;7/11/2026;6:10 PM;11:10 PM;345.0;Santa Cruz;Miami;5h;Airbus A320;170
+VU371;8/12/2026;7:17 PM;12:17 AM;346.0;Santa Cruz;Miami;5h;Embraer 190;171
+VU372;9/2/2026;8:24 PM;1:24 AM;347.0;Santa Cruz;Miami;5h;Boeing 737;172
+VU373;10/3/2026;9:31 PM;4:31 AM;378.0;Santa Cruz;New York;7h;Boeing 747;173
+VU374;11/1/2026;5:38 AM;12:38 PM;379.0;Santa Cruz;New York;7h;Airbus A320;174
+VU375;12/2/2026;6:45 AM;1:45 PM;380.0;Santa Cruz;New York;7h;Embraer 190;175
+VU376;13/3/2026;7:52 AM;3:52 PM;396.0;Santa Cruz;Los Ángeles;8h;Boeing 737;176
+VU377;14/1/2026;8:59 AM;4:59 PM;397.0;Santa Cruz;Los Ángeles;8h;Boeing 747;177
+VU378;15/2/2026;9:06 AM;5:06 PM;398.0;Santa Cruz;Los Ángeles;8h;Airbus A320;178
+VU379;16/3/2026;10:13 AM;12:13 PM;429.0;Santa Cruz;Barcelona;2h;Embraer 190;179
+VU380;17/1/2026;11:20 AM;1:20 PM;420.0;Santa Cruz;Barcelona;2h;Boeing 737;180
+VU381;18/2/2026;12:27 PM;2:27 PM;421.0;Santa Cruz;Barcelona;2h;Boeing 747;181
+VU382;19/3/2026;1:34 PM;4:34 PM;437.0;Santa Cruz;París;3h;Airbus A320;182
+VU383;20/4/2026;2:41 PM;5:41 PM;438.0;Santa Cruz;París;3h;Embraer 190;183
+VU384;21/5/2026;3:48 PM;6:48 PM;439.0;Santa Cruz;París;3h;Boeing 737;184
+VU385;22/6/2026;4:55 PM;9:55 PM;470.0;Santa Cruz;Toronto;5h;Boeing 747;185
+VU386;23/7/2026;5:02 PM;10:02 PM;471.0;Santa Cruz;Toronto;5h;Airbus A320;186
+VU387;24/8/2026;6:09 PM;11:09 PM;472.0;Santa Cruz;Toronto;5h;Embraer 190;187
+VU388;25/9/2026;7:16 PM;9:16 PM;188.0;Asunción;Quito;2h;Boeing 737;188
+VU389;26/10/2026;8:23 PM;10:23 PM;189.0;Asunción;Quito;2h;Boeing 747;189
+VU390;27/11/2026;9:30 PM;11:30 PM;180.0;Asunción;Quito;2h;Airbus A320;190
+VU391;28/12/2026;5:37 AM;8:37 AM;196.0;Asunción;Guayaquil;3h;Embraer 190;191
+VU392;1/2/2026;6:44 AM;9:44 AM;197.0;Asunción;Guayaquil;3h;Boeing 737;192
+VU393;2/3/2026;7:51 AM;10:51 AM;198.0;Asunción;Guayaquil;3h;Boeing 747;193
+VU394;3/1/2026;8:58 AM;1:58 PM;229.0;Asunción;Lima;5h;Airbus A320;194
+VU395;4/2/2026;9:05 AM;2:05 PM;230.0;Asunción;Lima;5h;Embraer 190;195
+VU396;5/3/2026;10:12 AM;3:12 PM;231.0;Asunción;Lima;5h;Boeing 737;196
+VU397;6/1/2026;11:19 AM;5:19 PM;247.0;Asunción;Santiago;6h;Boeing 747;197
+VU398;7/2/2026;12:26 PM;6:26 PM;248.0;Asunción;Santiago;6h;Airbus A320;198
+VU399;8/3/2026;1:33 PM;7:33 PM;249.0;Asunción;Santiago;6h;Embraer 190;199
+VU400;9/1/2026;2:40 PM;10:40 PM;270.0;Asunción;Montevideo;8h;Boeing 737;150
+VU401;10/2/2026;3:47 PM;11:47 PM;271.0;Asunción;Montevideo;8h;Boeing 747;151
+VU402;11/3/2026;4:54 PM;12:54 AM;272.0;Asunción;Montevideo;8h;Airbus A320;152
+VU403;12/4/2026;5:01 PM;2:01 AM;288.0;Asunción;São Paulo;9h;Embraer 190;153
+VU404;13/5/2026;6:08 PM;3:08 AM;289.0;Asunción;São Paulo;9h;Boeing 737;154
+VU405;14/6/2026;7:15 PM;4:15 AM;290.0;Asunción;São Paulo;9h;Boeing 747;155
+VU406;15/7/2026;8:22 PM;11:22 PM;321.0;Asunción;Ciudad de México;3h;Airbus A320;156
+VU407;16/8/2026;9:29 PM;12:29 AM;322.0;Asunción;Ciudad de México;3h;Embraer 190;157
+VU408;17/9/2026;5:36 AM;8:36 AM;323.0;Asunción;Ciudad de México;3h;Boeing 737;158
+VU409;18/10/2026;6:43 AM;10:43 AM;339.0;Asunción;Cancún;4h;Boeing 747;159
+VU410;19/11/2026;7:50 AM;11:50 AM;330.0;Asunción;Cancún;4h;Airbus A320;160
+VU411;20/12/2026;8:57 AM;12:57 PM;331.0;Asunción;Cancún;4h;Embraer 190;161
+VU412;21/2/2026;9:04 AM;3:04 PM;362.0;Asunción;Orlando;6h;Boeing 737;162
+VU413;22/3/2026;10:11 AM;4:11 PM;363.0;Asunción;Orlando;6h;Boeing 747;163
+VU414;23/1/2026;11:18 AM;5:18 PM;364.0;Asunción;Orlando;6h;Airbus A320;164
+VU415;24/2/2026;12:25 PM;7:25 PM;380.0;Asunción;New York;7h;Embraer 190;165
+VU416;25/3/2026;1:32 PM;8:32 PM;381.0;Asunción;New York;7h;Boeing 737;166
+VU417;26/1/2026;2:39 PM;9:39 PM;382.0;Asunción;New York;7h;Boeing 747;167
+VU418;27/2/2026;3:46 PM;12:46 AM;413.0;Asunción;Madrid;9h;Airbus A320;168
+VU419;28/3/2026;4:53 PM;1:53 AM;414.0;Asunción;Madrid;9h;Embraer 190;169
+VU420;1/1/2026;5:00 PM;2:00 AM;405.0;Asunción;Madrid;9h;Boeing 737;170
+VU421;2/2/2026;6:07 PM;8:07 PM;421.0;Asunción;Barcelona;2h;Boeing 747;171
+VU422;3/3/2026;7:14 PM;9:14 PM;422.0;Asunción;Barcelona;2h;Airbus A320;172
+VU423;4/4/2026;8:21 PM;10:21 PM;423.0;Asunción;Barcelona;2h;Embraer 190;173
+VU424;5/5/2026;9:28 PM;1:28 AM;454.0;Asunción;Ámsterdam;4h;Boeing 737;174
+VU425;6/6/2026;5:35 AM;9:35 AM;455.0;Asunción;Ámsterdam;4h;Boeing 747;175
+VU426;7/7/2026;6:42 AM;10:42 AM;456.0;Asunción;Ámsterdam;4h;Airbus A320;176
+VU427;8/8/2026;7:49 AM;12:49 PM;472.0;Asunción;Toronto;5h;Embraer 190;177
+VU428;9/9/2026;8:56 AM;1:56 PM;473.0;Asunción;Toronto;5h;Boeing 737;178
+VU429;10/10/2026;9:03 AM;2:03 PM;474.0;Asunción;Toronto;5h;Boeing 747;179
+VU430;11/11/2026;10:10 AM;12:10 PM;180.0;Montevideo;Quito;2h;Airbus A320;180
+VU431;12/12/2026;11:17 AM;1:17 PM;181.0;Montevideo;Quito;2h;Embraer 190;181
+VU432;13/2/2026;12:24 PM;2:24 PM;182.0;Montevideo;Quito;2h;Boeing 737;182
+VU433;14/3/2026;1:31 PM;5:31 PM;213.0;Montevideo;Bogotá;4h;Boeing 747;183
+VU434;15/1/2026;2:38 PM;6:38 PM;214.0;Montevideo;Bogotá;4h;Airbus A320;184
+VU435;16/2/2026;3:45 PM;7:45 PM;215.0;Montevideo;Bogotá;4h;Embraer 190;185
+VU436;17/3/2026;4:52 PM;9:52 PM;231.0;Montevideo;Lima;5h;Boeing 737;186
+VU437;18/1/2026;5:59 PM;10:59 PM;232.0;Montevideo;Lima;5h;Boeing 747;187
+VU438;19/2/2026;6:06 PM;11:06 PM;233.0;Montevideo;Lima;5h;Airbus A320;188
+VU439;20/3/2026;7:13 PM;2:13 AM;264.0;Montevideo;Buenos Aires;7h;Embraer 190;189
+VU440;21/1/2026;8:20 PM;3:20 AM;255.0;Montevideo;Buenos Aires;7h;Boeing 737;190
+VU441;22/2/2026;9:27 PM;4:27 AM;256.0;Montevideo;Buenos Aires;7h;Boeing 747;191
+VU442;23/3/2026;5:34 AM;7:34 AM;302.0;Montevideo;Río de Janeiro;2h;Airbus A320;192
+VU443;24/4/2026;6:41 AM;8:41 AM;303.0;Montevideo;Río de Janeiro;2h;Embraer 190;193
+VU444;25/5/2026;7:48 AM;9:48 AM;304.0;Montevideo;Río de Janeiro;2h;Boeing 737;194
+VU445;26/6/2026;8:55 AM;11:55 AM;320.0;Montevideo;Ciudad de México;3h;Boeing 747;195
+VU446;27/7/2026;9:02 AM;12:02 PM;321.0;Montevideo;Ciudad de México;3h;Airbus A320;196
+VU447;28/8/2026;10:09 AM;1:09 PM;322.0;Montevideo;Ciudad de México;3h;Embraer 190;197
+VU448;1/9/2026;11:16 AM;4:16 PM;353.0;Montevideo;Miami;5h;Boeing 737;198
+VU449;2/10/2026;12:23 PM;5:23 PM;354.0;Montevideo;Miami;5h;Boeing 747;199
+VU450;3/11/2026;1:30 PM;6:30 PM;345.0;Montevideo;Miami;5h;Airbus A320;150
+VU451;4/12/2026;2:37 PM;8:37 PM;361.0;Montevideo;Orlando;6h;Embraer 190;151
+VU452;5/2/2026;3:44 PM;9:44 PM;362.0;Montevideo;Orlando;6h;Boeing 737;152
+VU453;6/3/2026;4:51 PM;10:51 PM;363.0;Montevideo;Orlando;6h;Boeing 747;153
+VU454;7/1/2026;5:58 PM;1:58 AM;394.0;Montevideo;Los Ángeles;8h;Airbus A320;154
+VU455;8/2/2026;6:05 PM;2:05 AM;395.0;Montevideo;Los Ángeles;8h;Embraer 190;155
+VU456;9/3/2026;7:12 PM;3:12 AM;396.0;Montevideo;Los Ángeles;8h;Boeing 737;156
+VU457;10/1/2026;8:19 PM;5:19 AM;412.0;Montevideo;Madrid;9h;Boeing 747;157
+VU458;11/2/2026;9:26 PM;6:26 AM;413.0;Montevideo;Madrid;9h;Airbus A320;158
+VU459;12/3/2026;5:33 AM;2:33 PM;414.0;Montevideo;Madrid;9h;Embraer 190;159
+VU460;13/1/2026;6:40 AM;9:40 AM;435.0;Montevideo;París;3h;Boeing 737;160
+VU461;14/2/2026;7:47 AM;10:47 AM;436.0;Montevideo;París;3h;Boeing 747;161
+VU462;15/3/2026;8:54 AM;11:54 AM;437.0;Montevideo;París;3h;Airbus A320;162
+VU463;16/4/2026;9:01 AM;1:01 PM;453.0;Montevideo;Ámsterdam;4h;Embraer 190;163
+VU464;17/5/2026;10:08 AM;2:08 PM;454.0;Montevideo;Ámsterdam;4h;Boeing 737;164
+VU465;18/6/2026;11:15 AM;3:15 PM;455.0;Montevideo;Ámsterdam;4h;Boeing 747;165
+VU466;19/7/2026;12:22 PM;3:22 PM;201.0;São Paulo;Guayaquil;3h;Airbus A320;166
+VU467;20/8/2026;1:29 PM;4:29 PM;202.0;São Paulo;Guayaquil;3h;Embraer 190;167
+VU468;21/9/2026;2:36 PM;5:36 PM;203.0;São Paulo;Guayaquil;3h;Boeing 737;168
+VU469;22/10/2026;3:43 PM;7:43 PM;219.0;São Paulo;Bogotá;4h;Boeing 747;169
+VU470;23/11/2026;4:50 PM;8:50 PM;210.0;São Paulo;Bogotá;4h;Airbus A320;170
+VU471;24/12/2026;5:57 PM;9:57 PM;211.0;São Paulo;Bogotá;4h;Embraer 190;171
+VU472;25/2/2026;6:04 PM;12:04 AM;242.0;São Paulo;Santiago;6h;Boeing 737;172
+VU473;26/3/2026;7:11 PM;1:11 AM;243.0;São Paulo;Santiago;6h;Boeing 747;173
+VU474;27/1/2026;8:18 PM;2:18 AM;244.0;São Paulo;Santiago;6h;Airbus A320;174
+VU475;28/2/2026;9:25 PM;4:25 AM;260.0;São Paulo;Buenos Aires;7h;Embraer 190;175
+VU476;1/3/2026;5:32 AM;12:32 PM;261.0;São Paulo;Buenos Aires;7h;Boeing 737;176
+VU477;2/1/2026;6:39 AM;1:39 PM;262.0;São Paulo;Buenos Aires;7h;Boeing 747;177
+VU478;3/2/2026;7:46 AM;9:46 AM;308.0;São Paulo;Río de Janeiro;2h;Airbus A320;178
+VU479;4/3/2026;8:53 AM;10:53 AM;309.0;São Paulo;Río de Janeiro;2h;Embraer 190;179
+VU480;5/1/2026;9:00 AM;11:00 AM;300.0;São Paulo;Río de Janeiro;2h;Boeing 737;180
+VU481;6/2/2026;10:07 AM;2:07 PM;331.0;São Paulo;Cancún;4h;Boeing 747;181
+VU482;7/3/2026;11:14 AM;3:14 PM;332.0;São Paulo;Cancún;4h;Airbus A320;182
+VU483;8/4/2026;12:21 PM;4:21 PM;333.0;São Paulo;Cancún;4h;Embraer 190;183
+VU484;9/5/2026;1:28 PM;6:28 PM;349.0;São Paulo;Miami;5h;Boeing 737;184
+VU485;10/6/2026;2:35 PM;7:35 PM;350.0;São Paulo;Miami;5h;Boeing 747;185
+VU486;11/7/2026;3:42 PM;8:42 PM;351.0;São Paulo;Miami;5h;Airbus A320;186
+VU487;12/8/2026;4:49 PM;11:49 PM;382.0;São Paulo;New York;7h;Embraer 190;187
+VU488;13/9/2026;5:56 PM;12:56 AM;383.0;São Paulo;New York;7h;Boeing 737;188
+VU489;14/10/2026;6:03 PM;1:03 AM;384.0;São Paulo;New York;7h;Boeing 747;189
+VU490;15/11/2026;7:10 PM;3:10 AM;390.0;São Paulo;Los Ángeles;8h;Airbus A320;190
+VU491;16/12/2026;8:17 PM;4:17 AM;391.0;São Paulo;Los Ángeles;8h;Embraer 190;191
+VU492;17/2/2026;9:24 PM;5:24 AM;392.0;São Paulo;Los Ángeles;8h;Boeing 737;192
+VU493;18/3/2026;5:31 AM;7:31 AM;423.0;São Paulo;Barcelona;2h;Boeing 747;193
+VU494;19/1/2026;6:38 AM;8:38 AM;424.0;São Paulo;Barcelona;2h;Airbus A320;194
+VU495;20/2/2026;7:45 AM;9:45 AM;425.0;São Paulo;Barcelona;2h;Embraer 190;195
+VU496;21/3/2026;8:52 AM;11:52 AM;441.0;São Paulo;París;3h;Boeing 737;196
+VU497;22/1/2026;9:59 AM;12:59 PM;442.0;São Paulo;París;3h;Boeing 747;197
+VU498;23/2/2026;10:06 AM;1:06 PM;443.0;São Paulo;París;3h;Airbus A320;198
+VU499;24/3/2026;11:13 AM;4:13 PM;474.0;São Paulo;Toronto;5h;Embraer 190;199
+VU500;25/1/2026;12:20 PM;5:20 PM;465.0;São Paulo;Toronto;5h;Boeing 737;150
+VU501;26/2/2026;1:27 PM;6:27 PM;466.0;São Paulo;Toronto;5h;Boeing 747;151
+VU502;27/3/2026;2:34 PM;4:34 PM;182.0;Río de Janeiro;Quito;2h;Airbus A320;152
+VU503;28/4/2026;3:41 PM;5:41 PM;183.0;Río de Janeiro;Quito;2h;Embraer 190;153
+VU504;1/5/2026;4:48 PM;6:48 PM;184.0;Río de Janeiro;Quito;2h;Boeing 737;154
+VU505;2/6/2026;5:55 PM;8:55 PM;200.0;Río de Janeiro;Guayaquil;3h;Boeing 747;155
+VU506;3/7/2026;6:02 PM;9:02 PM;201.0;Río de Janeiro;Guayaquil;3h;Airbus A320;156
+VU507;4/8/2026;7:09 PM;10:09 PM;202.0;Río de Janeiro;Guayaquil;3h;Embraer 190;157
+VU508;5/9/2026;8:16 PM;1:16 AM;233.0;Río de Janeiro;Lima;5h;Boeing 737;158
+VU509;6/10/2026;9:23 PM;2:23 AM;234.0;Río de Janeiro;Lima;5h;Boeing 747;159
+VU510;7/11/2026;5:30 AM;10:30 AM;225.0;Río de Janeiro;Lima;5h;Airbus A320;160
+VU511;8/12/2026;6:37 AM;12:37 PM;241.0;Río de Janeiro;Santiago;6h;Embraer 190;161
+VU512;9/2/2026;7:44 AM;1:44 PM;242.0;Río de Janeiro;Santiago;6h;Boeing 737;162
+VU513;10/3/2026;8:51 AM;2:51 PM;243.0;Río de Janeiro;Santiago;6h;Boeing 747;163
+VU514;11/1/2026;9:58 AM;5:58 PM;274.0;Río de Janeiro;Montevideo;8h;Airbus A320;164
+VU515;12/2/2026;10:05 AM;6:05 PM;275.0;Río de Janeiro;Montevideo;8h;Embraer 190;165
+VU516;13/3/2026;11:12 AM;7:12 PM;276.0;Río de Janeiro;Montevideo;8h;Boeing 737;166
+VU517;14/1/2026;12:19 PM;9:19 PM;292.0;Río de Janeiro;São Paulo;9h;Boeing 747;167
+VU518;15/2/2026;1:26 PM;10:26 PM;293.0;Río de Janeiro;São Paulo;9h;Airbus A320;168
+VU519;16/3/2026;2:33 PM;11:33 PM;294.0;Río de Janeiro;São Paulo;9h;Embraer 190;169
+VU520;17/1/2026;3:40 PM;6:40 PM;315.0;Río de Janeiro;Ciudad de México;3h;Boeing 737;170
+VU521;18/2/2026;4:47 PM;7:47 PM;316.0;Río de Janeiro;Ciudad de México;3h;Boeing 747;171
+VU522;19/3/2026;5:54 PM;8:54 PM;317.0;Río de Janeiro;Ciudad de México;3h;Airbus A320;172
+VU523;20/4/2026;6:01 PM;10:01 PM;333.0;Río de Janeiro;Cancún;4h;Embraer 190;173
+VU524;21/5/2026;7:08 PM;11:08 PM;334.0;Río de Janeiro;Cancún;4h;Boeing 737;174
+VU525;22/6/2026;8:15 PM;12:15 AM;335.0;Río de Janeiro;Cancún;4h;Boeing 747;175
+VU526;23/7/2026;9:22 PM;3:22 AM;366.0;Río de Janeiro;Orlando;6h;Airbus A320;176
+VU527;24/8/2026;5:29 AM;11:29 AM;367.0;Río de Janeiro;Orlando;6h;Embraer 190;177
+VU528;25/9/2026;6:36 AM;12:36 PM;368.0;Río de Janeiro;Orlando;6h;Boeing 737;178
+VU529;26/10/2026;7:43 AM;2:43 PM;384.0;Río de Janeiro;New York;7h;Boeing 747;179
+VU530;27/11/2026;8:50 AM;3:50 PM;375.0;Río de Janeiro;New York;7h;Airbus A320;180
+VU531;28/12/2026;9:57 AM;4:57 PM;376.0;Río de Janeiro;New York;7h;Embraer 190;181
+VU532;1/2/2026;10:04 AM;7:04 PM;407.0;Río de Janeiro;Madrid;9h;Boeing 737;182
+VU533;2/3/2026;11:11 AM;8:11 PM;408.0;Río de Janeiro;Madrid;9h;Boeing 747;183
+VU534;3/1/2026;12:18 PM;9:18 PM;409.0;Río de Janeiro;Madrid;9h;Airbus A320;184
+VU535;4/2/2026;1:25 PM;3:25 PM;425.0;Río de Janeiro;Barcelona;2h;Embraer 190;185
+VU536;5/3/2026;2:32 PM;4:32 PM;426.0;Río de Janeiro;Barcelona;2h;Boeing 737;186
+VU537;6/1/2026;3:39 PM;5:39 PM;427.0;Río de Janeiro;Barcelona;2h;Boeing 747;187
+VU538;7/2/2026;4:46 PM;8:46 PM;458.0;Río de Janeiro;Ámsterdam;4h;Airbus A320;188
+VU539;8/3/2026;5:53 PM;9:53 PM;459.0;Río de Janeiro;Ámsterdam;4h;Embraer 190;189
+VU540;9/1/2026;6:00 PM;10:00 PM;450.0;Río de Janeiro;Ámsterdam;4h;Boeing 737;190
+VU541;10/2/2026;7:07 PM;12:07 AM;466.0;Río de Janeiro;Toronto;5h;Boeing 747;191
+VU542;11/3/2026;8:14 PM;1:14 AM;467.0;Río de Janeiro;Toronto;5h;Airbus A320;192
+VU543;12/4/2026;9:21 PM;2:21 AM;468.0;Río de Janeiro;Toronto;5h;Embraer 190;193
+VU544;13/5/2026;5:28 AM;7:28 AM;184.0;Ciudad de México;Quito;2h;Boeing 737;194
+VU545;14/6/2026;6:35 AM;8:35 AM;185.0;Ciudad de México;Quito;2h;Boeing 747;195
+VU546;15/7/2026;7:42 AM;9:42 AM;186.0;Ciudad de México;Quito;2h;Airbus A320;196
+VU547;16/8/2026;8:49 AM;12:49 PM;217.0;Ciudad de México;Bogotá;4h;Embraer 190;197
+VU548;17/9/2026;9:56 AM;1:56 PM;218.0;Ciudad de México;Bogotá;4h;Boeing 737;198
+VU549;18/10/2026;10:03 AM;2:03 PM;219.0;Ciudad de México;Bogotá;4h;Boeing 747;199
+VU550;19/11/2026;11:10 AM;4:10 PM;225.0;Ciudad de México;Lima;5h;Airbus A320;150
+VU551;20/12/2026;12:17 PM;5:17 PM;226.0;Ciudad de México;Lima;5h;Embraer 190;151
+VU552;21/2/2026;1:24 PM;6:24 PM;227.0;Ciudad de México;Lima;5h;Boeing 737;152
+VU553;22/3/2026;2:31 PM;9:31 PM;258.0;Ciudad de México;Buenos Aires;7h;Boeing 747;153
+VU554;23/1/2026;3:38 PM;10:38 PM;259.0;Ciudad de México;Buenos Aires;7h;Airbus A320;154
+VU555;24/2/2026;4:45 PM;11:45 PM;260.0;Ciudad de México;Buenos Aires;7h;Embraer 190;155
+VU556;25/3/2026;5:52 PM;1:52 AM;276.0;Ciudad de México;Montevideo;8h;Boeing 737;156
+VU557;26/1/2026;6:59 PM;2:59 AM;277.0;Ciudad de México;Montevideo;8h;Boeing 747;157
+VU558;27/2/2026;7:06 PM;3:06 AM;278.0;Ciudad de México;Montevideo;8h;Airbus A320;158
+VU559;28/3/2026;8:13 PM;10:13 PM;309.0;Ciudad de México;Río de Janeiro;2h;Embraer 190;159
+VU560;1/1/2026;9:20 PM;11:20 PM;300.0;Ciudad de México;Río de Janeiro;2h;Boeing 737;160
+VU561;2/2/2026;5:27 AM;7:27 AM;301.0;Ciudad de México;Río de Janeiro;2h;Boeing 747;161
+VU562;3/3/2026;6:34 AM;11:34 AM;347.0;Ciudad de México;Miami;5h;Airbus A320;162
+VU563;4/4/2026;7:41 AM;12:41 PM;348.0;Ciudad de México;Miami;5h;Embraer 190;163
+VU564;5/5/2026;8:48 AM;1:48 PM;349.0;Ciudad de México;Miami;5h;Boeing 737;164
+VU565;6/6/2026;9:55 AM;3:55 PM;365.0;Ciudad de México;Orlando;6h;Boeing 747;165
+VU566;7/7/2026;10:02 AM;4:02 PM;366.0;Ciudad de México;Orlando;6h;Airbus A320;166
+VU567;8/8/2026;11:09 AM;5:09 PM;367.0;Ciudad de México;Orlando;6h;Embraer 190;167
+VU568;9/9/2026;12:16 PM;8:16 PM;398.0;Ciudad de México;Los Ángeles;8h;Boeing 737;168
+VU569;10/10/2026;1:23 PM;9:23 PM;399.0;Ciudad de México;Los Ángeles;8h;Boeing 747;169
+VU570;11/11/2026;2:30 PM;10:30 PM;390.0;Ciudad de México;Los Ángeles;8h;Airbus A320;170
+VU571;12/12/2026;3:37 PM;12:37 AM;406.0;Ciudad de México;Madrid;9h;Embraer 190;171
+VU572;13/2/2026;4:44 PM;1:44 AM;407.0;Ciudad de México;Madrid;9h;Boeing 737;172
+VU573;14/3/2026;5:51 PM;2:51 AM;408.0;Ciudad de México;Madrid;9h;Boeing 747;173
+VU574;15/1/2026;6:58 PM;9:58 PM;439.0;Ciudad de México;París;3h;Airbus A320;174
+VU575;16/2/2026;7:05 PM;10:05 PM;440.0;Ciudad de México;París;3h;Embraer 190;175
+VU576;17/3/2026;8:12 PM;11:12 PM;441.0;Ciudad de México;París;3h;Boeing 737;176
+VU577;18/1/2026;9:19 PM;1:19 AM;457.0;Ciudad de México;Ámsterdam;4h;Boeing 747;177
+VU578;19/2/2026;5:26 AM;9:26 AM;458.0;Ciudad de México;Ámsterdam;4h;Airbus A320;178
+VU579;20/3/2026;6:33 AM;10:33 AM;459.0;Ciudad de México;Ámsterdam;4h;Embraer 190;179
+VU580;21/1/2026;7:40 AM;10:40 AM;195.0;Cancún;Guayaquil;3h;Boeing 737;180
+VU581;22/2/2026;8:47 AM;11:47 AM;196.0;Cancún;Guayaquil;3h;Boeing 747;181
+VU582;23/3/2026;9:54 AM;12:54 PM;197.0;Cancún;Guayaquil;3h;Airbus A320;182
+VU583;24/4/2026;10:01 AM;2:01 PM;213.0;Cancún;Bogotá;4h;Embraer 190;183
+VU584;25/5/2026;11:08 AM;3:08 PM;214.0;Cancún;Bogotá;4h;Boeing 737;184
+VU585;26/6/2026;12:15 PM;4:15 PM;215.0;Cancún;Bogotá;4h;Boeing 747;185
+VU586;27/7/2026;1:22 PM;7:22 PM;246.0;Cancún;Santiago;6h;Airbus A320;186
+VU587;28/8/2026;2:29 PM;8:29 PM;247.0;Cancún;Santiago;6h;Embraer 190;187
+VU588;1/9/2026;3:36 PM;9:36 PM;248.0;Cancún;Santiago;6h;Boeing 737;188
+VU589;2/10/2026;4:43 PM;11:43 PM;264.0;Cancún;Buenos Aires;7h;Boeing 747;189
+VU590;3/11/2026;5:50 PM;12:50 AM;255.0;Cancún;Buenos Aires;7h;Airbus A320;190
+VU591;4/12/2026;6:57 PM;1:57 AM;256.0;Cancún;Buenos Aires;7h;Embraer 190;191
+VU592;5/2/2026;7:04 PM;4:04 AM;287.0;Cancún;São Paulo;9h;Boeing 737;192
+VU593;6/3/2026;8:11 PM;5:11 AM;288.0;Cancún;São Paulo;9h;Boeing 747;193
+VU594;7/1/2026;9:18 PM;6:18 AM;289.0;Cancún;São Paulo;9h;Airbus A320;194
+VU595;8/2/2026;5:25 AM;7:25 AM;305.0;Cancún;Río de Janeiro;2h;Embraer 190;195
+VU596;9/3/2026;6:32 AM;8:32 AM;306.0;Cancún;Río de Janeiro;2h;Boeing 737;196
+VU597;10/1/2026;7:39 AM;9:39 AM;307.0;Cancún;Río de Janeiro;2h;Boeing 747;197
+VU598;11/2/2026;8:46 AM;1:46 PM;353.0;Cancún;Miami;5h;Airbus A320;198
+VU599;12/3/2026;9:53 AM;2:53 PM;354.0;Cancún;Miami;5h;Embraer 190;199
+VU600;13/1/2026;10:00 AM;3:00 PM;345.0;Cancún;Miami;5h;Boeing 737;150
+VU601;14/2/2026;11:07 AM;6:07 PM;376.0;Cancún;New York;7h;Boeing 747;151
+VU602;15/3/2026;12:14 PM;7:14 PM;377.0;Cancún;New York;7h;Airbus A320;152
+VU603;16/4/2026;1:21 PM;8:21 PM;378.0;Cancún;New York;7h;Embraer 190;153
+VU604;17/5/2026;2:28 PM;10:28 PM;394.0;Cancún;Los Ángeles;8h;Boeing 737;154
+VU605;18/6/2026;3:35 PM;11:35 PM;395.0;Cancún;Los Ángeles;8h;Boeing 747;155
+VU606;19/7/2026;4:42 PM;12:42 AM;396.0;Cancún;Los Ángeles;8h;Airbus A320;156
+VU607;20/8/2026;5:49 PM;7:49 PM;427.0;Cancún;Barcelona;2h;Embraer 190;157
+VU608;21/9/2026;6:56 PM;8:56 PM;428.0;Cancún;Barcelona;2h;Boeing 737;158
+VU609;22/10/2026;7:03 PM;9:03 PM;429.0;Cancún;Barcelona;2h;Boeing 747;159
+VU610;23/11/2026;8:10 PM;11:10 PM;435.0;Cancún;París;3h;Airbus A320;160
+VU611;24/12/2026;9:17 PM;12:17 AM;436.0;Cancún;París;3h;Embraer 190;161
+VU612;25/2/2026;5:24 AM;8:24 AM;437.0;Cancún;París;3h;Boeing 737;162
+VU613;26/3/2026;6:31 AM;11:31 AM;468.0;Cancún;Toronto;5h;Boeing 747;163
+VU614;27/1/2026;7:38 AM;12:38 PM;469.0;Cancún;Toronto;5h;Airbus A320;164
+VU615;28/2/2026;8:45 AM;1:45 PM;470.0;Cancún;Toronto;5h;Embraer 190;165
+VU616;1/3/2026;9:52 AM;11:52 AM;186.0;Panamá;Quito;2h;Boeing 737;166
+VU617;2/1/2026;10:59 AM;12:59 PM;187.0;Panamá;Quito;2h;Boeing 747;167
+VU618;3/2/2026;11:06 AM;1:06 PM;188.0;Panamá;Quito;2h;Airbus A320;168
+VU619;4/3/2026;12:13 PM;3:13 PM;204.0;Panamá;Guayaquil;3h;Embraer 190;169
+VU620;5/1/2026;1:20 PM;4:20 PM;195.0;Panamá;Guayaquil;3h;Boeing 737;170
+VU621;6/2/2026;2:27 PM;5:27 PM;196.0;Panamá;Guayaquil;3h;Boeing 747;171
+VU622;7/3/2026;3:34 PM;8:34 PM;227.0;Panamá;Lima;5h;Airbus A320;172
+VU623;8/4/2026;4:41 PM;9:41 PM;228.0;Panamá;Lima;5h;Embraer 190;173
+VU624;9/5/2026;5:48 PM;10:48 PM;229.0;Panamá;Lima;5h;Boeing 737;174
+VU625;10/6/2026;6:55 PM;12:55 AM;245.0;Panamá;Santiago;6h;Boeing 747;175
+VU626;11/7/2026;7:02 PM;1:02 AM;246.0;Panamá;Santiago;6h;Airbus A320;176
+VU627;12/8/2026;8:09 PM;2:09 AM;247.0;Panamá;Santiago;6h;Embraer 190;177
+VU628;13/9/2026;9:16 PM;5:16 AM;278.0;Panamá;Montevideo;8h;Boeing 737;178
+VU629;14/10/2026;5:23 AM;1:23 PM;279.0;Panamá;Montevideo;8h;Boeing 747;179
+VU630;15/11/2026;6:30 AM;2:30 PM;270.0;Panamá;Montevideo;8h;Airbus A320;180
+VU631;16/12/2026;7:37 AM;4:37 PM;286.0;Panamá;São Paulo;9h;Embraer 190;181
+VU632;17/2/2026;8:44 AM;5:44 PM;287.0;Panamá;São Paulo;9h;Boeing 737;182
+VU633;18/3/2026;9:51 AM;6:51 PM;288.0;Panamá;São Paulo;9h;Boeing 747;183
+VU634;19/1/2026;10:58 AM;1:58 PM;319.0;Panamá;Ciudad de México;3h;Airbus A320;184
+VU635;20/2/2026;11:05 AM;2:05 PM;320.0;Panamá;Ciudad de México;3h;Embraer 190;185
+VU636;21/3/2026;12:12 PM;3:12 PM;321.0;Panamá;Ciudad de México;3h;Boeing 737;186
+VU637;22/1/2026;1:19 PM;5:19 PM;337.0;Panamá;Cancún;4h;Boeing 747;187
+VU638;23/2/2026;2:26 PM;6:26 PM;338.0;Panamá;Cancún;4h;Airbus A320;188
+VU639;24/3/2026;3:33 PM;7:33 PM;339.0;Panamá;Cancún;4h;Embraer 190;189
+VU640;25/1/2026;4:40 PM;10:40 PM;360.0;Panamá;Orlando;6h;Boeing 737;190
+VU641;26/2/2026;5:47 PM;11:47 PM;361.0;Panamá;Orlando;6h;Boeing 747;191
+VU642;27/3/2026;6:54 PM;12:54 AM;362.0;Panamá;Orlando;6h;Airbus A320;192
+VU643;28/4/2026;7:01 PM;2:01 AM;378.0;Panamá;New York;7h;Embraer 190;193
+VU644;1/5/2026;8:08 PM;3:08 AM;379.0;Panamá;New York;7h;Boeing 737;194
+VU645;2/6/2026;9:15 PM;4:15 AM;380.0;Panamá;New York;7h;Boeing 747;195
+VU646;3/7/2026;5:22 AM;2:22 PM;411.0;Panamá;Madrid;9h;Airbus A320;196
+VU647;4/8/2026;6:29 AM;3:29 PM;412.0;Panamá;Madrid;9h;Embraer 190;197
+VU648;5/9/2026;7:36 AM;4:36 PM;413.0;Panamá;Madrid;9h;Boeing 737;198
+VU649;6/10/2026;8:43 AM;10:43 AM;429.0;Panamá;Barcelona;2h;Boeing 747;199
+VU650;7/11/2026;9:50 AM;11:50 AM;420.0;Panamá;Barcelona;2h;Airbus A320;150
+VU651;8/12/2026;10:57 AM;12:57 PM;421.0;Panamá;Barcelona;2h;Embraer 190;151
+VU652;9/2/2026;11:04 AM;3:04 PM;452.0;Panamá;Ámsterdam;4h;Boeing 737;152
+VU653;10/3/2026;12:11 PM;4:11 PM;453.0;Panamá;Ámsterdam;4h;Boeing 747;153
+VU654;11/1/2026;1:18 PM;5:18 PM;454.0;Panamá;Ámsterdam;4h;Airbus A320;154
+VU655;12/2/2026;2:25 PM;7:25 PM;470.0;Panamá;Toronto;5h;Embraer 190;155
+VU656;13/3/2026;3:32 PM;8:32 PM;471.0;Panamá;Toronto;5h;Boeing 737;156
+VU657;14/1/2026;4:39 PM;9:39 PM;472.0;Panamá;Toronto;5h;Boeing 747;157
+VU658;15/2/2026;5:46 PM;7:46 PM;188.0;San José;Quito;2h;Airbus A320;158
+VU659;16/3/2026;6:53 PM;8:53 PM;189.0;San José;Quito;2h;Embraer 190;159
+VU660;17/1/2026;7:00 PM;9:00 PM;180.0;San José;Quito;2h;Boeing 737;160
+VU661;18/2/2026;8:07 PM;12:07 AM;211.0;San José;Bogotá;4h;Boeing 747;161
+VU662;19/3/2026;9:14 PM;1:14 AM;212.0;San José;Bogotá;4h;Airbus A320;162
+VU663;20/4/2026;5:21 AM;9:21 AM;213.0;San José;Bogotá;4h;Embraer 190;163
+VU664;21/5/2026;6:28 AM;11:28 AM;229.0;San José;Lima;5h;Boeing 737;164
+VU665;22/6/2026;7:35 AM;12:35 PM;230.0;San José;Lima;5h;Boeing 747;165
+VU666;23/7/2026;8:42 AM;1:42 PM;231.0;San José;Lima;5h;Airbus A320;166
+VU667;24/8/2026;9:49 AM;4:49 PM;262.0;San José;Buenos Aires;7h;Embraer 190;167
+VU668;25/9/2026;10:56 AM;5:56 PM;263.0;San José;Buenos Aires;7h;Boeing 737;168
+VU669;26/10/2026;11:03 AM;6:03 PM;264.0;San José;Buenos Aires;7h;Boeing 747;169
+VU670;27/11/2026;12:10 PM;8:10 PM;270.0;San José;Montevideo;8h;Airbus A320;170
+VU671;28/12/2026;1:17 PM;9:17 PM;271.0;San José;Montevideo;8h;Embraer 190;171
+VU672;1/2/2026;2:24 PM;10:24 PM;272.0;San José;Montevideo;8h;Boeing 737;172
+VU673;2/3/2026;3:31 PM;5:31 PM;303.0;San José;Río de Janeiro;2h;Boeing 747;173
+VU674;3/1/2026;4:38 PM;6:38 PM;304.0;San José;Río de Janeiro;2h;Airbus A320;174
+VU675;4/2/2026;5:45 PM;7:45 PM;305.0;San José;Río de Janeiro;2h;Embraer 190;175
+VU676;5/3/2026;6:52 PM;9:52 PM;321.0;San José;Ciudad de México;3h;Boeing 737;176
+VU677;6/1/2026;7:59 PM;10:59 PM;322.0;San José;Ciudad de México;3h;Boeing 747;177
+VU678;7/2/2026;8:06 PM;11:06 PM;323.0;San José;Ciudad de México;3h;Airbus A320;178
+VU679;8/3/2026;9:13 PM;2:13 AM;354.0;San José;Miami;5h;Embraer 190;179
+VU680;9/1/2026;5:20 AM;10:20 AM;345.0;San José;Miami;5h;Boeing 737;180
+VU681;10/2/2026;6:27 AM;11:27 AM;346.0;San José;Miami;5h;Boeing 747;181
+VU682;11/3/2026;7:34 AM;1:34 PM;362.0;San José;Orlando;6h;Airbus A320;182
+VU683;12/4/2026;8:41 AM;2:41 PM;363.0;San José;Orlando;6h;Embraer 190;183
+VU684;13/5/2026;9:48 AM;3:48 PM;364.0;San José;Orlando;6h;Boeing 737;184
+VU685;14/6/2026;10:55 AM;6:55 PM;395.0;San José;Los Ángeles;8h;Boeing 747;185
+VU686;15/7/2026;11:02 AM;7:02 PM;396.0;San José;Los Ángeles;8h;Airbus A320;186
+VU687;16/8/2026;12:09 PM;8:09 PM;397.0;San José;Los Ángeles;8h;Embraer 190;187
+VU688;17/9/2026;1:16 PM;10:16 PM;413.0;San José;Madrid;9h;Boeing 737;188
+VU689;18/10/2026;2:23 PM;11:23 PM;414.0;San José;Madrid;9h;Boeing 747;189
+VU690;19/11/2026;3:30 PM;12:30 AM;405.0;San José;Madrid;9h;Airbus A320;190
+VU691;20/12/2026;4:37 PM;7:37 PM;436.0;San José;París;3h;Embraer 190;191
+VU692;21/2/2026;5:44 PM;8:44 PM;437.0;San José;París;3h;Boeing 737;192
+VU693;22/3/2026;6:51 PM;9:51 PM;438.0;San José;París;3h;Boeing 747;193
+VU694;23/1/2026;7:58 PM;11:58 PM;454.0;San José;Ámsterdam;4h;Airbus A320;194
+VU695;24/2/2026;8:05 PM;12:05 AM;455.0;San José;Ámsterdam;4h;Embraer 190;195
+VU696;25/3/2026;9:12 PM;1:12 AM;456.0;San José;Ámsterdam;4h;Boeing 737;196
+VU697;26/1/2026;5:19 AM;8:19 AM;202.0;San Salvador;Guayaquil;3h;Boeing 747;197
+VU698;27/2/2026;6:26 AM;9:26 AM;203.0;San Salvador;Guayaquil;3h;Airbus A320;198
+VU699;28/3/2026;7:33 AM;10:33 AM;204.0;San Salvador;Guayaquil;3h;Embraer 190;199
+VU700;1/1/2026;8:40 AM;12:40 PM;210.0;San Salvador;Bogotá;4h;Boeing 737;150
+VU701;2/2/2026;9:47 AM;1:47 PM;211.0;San Salvador;Bogotá;4h;Boeing 747;151
+VU702;3/3/2026;10:54 AM;2:54 PM;212.0;San Salvador;Bogotá;4h;Airbus A320;152
+VU703;4/4/2026;11:01 AM;5:01 PM;243.0;San Salvador;Santiago;6h;Embraer 190;153
+VU704;5/5/2026;12:08 PM;6:08 PM;244.0;San Salvador;Santiago;6h;Boeing 737;154
+VU705;6/6/2026;1:15 PM;7:15 PM;245.0;San Salvador;Santiago;6h;Boeing 747;155
+VU706;7/7/2026;2:22 PM;9:22 PM;261.0;San Salvador;Buenos Aires;7h;Airbus A320;156
+VU707;8/8/2026;3:29 PM;10:29 PM;262.0;San Salvador;Buenos Aires;7h;Embraer 190;157
+VU708;9/9/2026;4:36 PM;11:36 PM;263.0;San Salvador;Buenos Aires;7h;Boeing 737;158
+VU709;10/10/2026;5:43 PM;2:43 AM;294.0;San Salvador;São Paulo;9h;Boeing 747;159
+VU710;11/11/2026;6:50 PM;3:50 AM;285.0;San Salvador;São Paulo;9h;Airbus A320;160
+VU711;12/12/2026;7:57 PM;4:57 AM;286.0;San Salvador;São Paulo;9h;Embraer 190;161
+VU712;13/2/2026;8:04 PM;10:04 PM;302.0;San Salvador;Río de Janeiro;2h;Boeing 737;162
+VU713;14/3/2026;9:11 PM;11:11 PM;303.0;San Salvador;Río de Janeiro;2h;Boeing 747;163
+VU714;15/1/2026;5:18 AM;7:18 AM;304.0;San Salvador;Río de Janeiro;2h;Airbus A320;164
+VU715;16/2/2026;6:25 AM;10:25 AM;335.0;San Salvador;Cancún;4h;Embraer 190;165
+VU716;17/3/2026;7:32 AM;11:32 AM;336.0;San Salvador;Cancún;4h;Boeing 737;166
+VU717;18/1/2026;8:39 AM;12:39 PM;337.0;San Salvador;Cancún;4h;Boeing 747;167
+VU718;19/2/2026;9:46 AM;2:46 PM;353.0;San Salvador;Miami;5h;Airbus A320;168
+VU719;20/3/2026;10:53 AM;3:53 PM;354.0;San Salvador;Miami;5h;Embraer 190;169
+VU720;21/1/2026;11:00 AM;4:00 PM;345.0;San Salvador;Miami;5h;Boeing 737;170
+VU721;22/2/2026;12:07 PM;7:07 PM;376.0;San Salvador;New York;7h;Boeing 747;171
+VU722;23/3/2026;1:14 PM;8:14 PM;377.0;San Salvador;New York;7h;Airbus A320;172
+VU723;24/4/2026;2:21 PM;9:21 PM;378.0;San Salvador;New York;7h;Embraer 190;173
+VU724;25/5/2026;3:28 PM;11:28 PM;394.0;San Salvador;Los Ángeles;8h;Boeing 737;174
+VU725;26/6/2026;4:35 PM;12:35 AM;395.0;San Salvador;Los Ángeles;8h;Boeing 747;175
+VU726;27/7/2026;5:42 PM;1:42 AM;396.0;San Salvador;Los Ángeles;8h;Airbus A320;176
+VU727;28/8/2026;6:49 PM;8:49 PM;427.0;San Salvador;Barcelona;2h;Embraer 190;177
+VU728;1/9/2026;7:56 PM;9:56 PM;428.0;San Salvador;Barcelona;2h;Boeing 737;178
+VU729;2/10/2026;8:03 PM;10:03 PM;429.0;San Salvador;Barcelona;2h;Boeing 747;179
+VU730;3/11/2026;9:10 PM;12:10 AM;435.0;San Salvador;París;3h;Airbus A320;180
+VU731;4/12/2026;5:17 AM;8:17 AM;436.0;San Salvador;París;3h;Embraer 190;181
+VU732;5/2/2026;6:24 AM;9:24 AM;437.0;San Salvador;París;3h;Boeing 737;182
+VU733;6/3/2026;7:31 AM;12:31 PM;468.0;San Salvador;Toronto;5h;Boeing 747;183
+VU734;7/1/2026;8:38 AM;1:38 PM;469.0;San Salvador;Toronto;5h;Airbus A320;184
+VU735;8/2/2026;9:45 AM;2:45 PM;470.0;San Salvador;Toronto;5h;Embraer 190;185
+VU736;9/3/2026;10:52 AM;12:52 PM;186.0;Caracas;Quito;2h;Boeing 737;186
+VU737;10/1/2026;11:59 AM;1:59 PM;187.0;Caracas;Quito;2h;Boeing 747;187
+VU738;11/2/2026;12:06 PM;2:06 PM;188.0;Caracas;Quito;2h;Airbus A320;188
+VU739;12/3/2026;1:13 PM;4:13 PM;204.0;Caracas;Guayaquil;3h;Embraer 190;189
+VU740;13/1/2026;2:20 PM;5:20 PM;195.0;Caracas;Guayaquil;3h;Boeing 737;190
+VU741;14/2/2026;3:27 PM;6:27 PM;196.0;Caracas;Guayaquil;3h;Boeing 747;191
+VU742;15/3/2026;4:34 PM;9:34 PM;227.0;Caracas;Lima;5h;Airbus A320;192
+VU743;16/4/2026;5:41 PM;10:41 PM;228.0;Caracas;Lima;5h;Embraer 190;193
+VU744;17/5/2026;6:48 PM;11:48 PM;229.0;Caracas;Lima;5h;Boeing 737;194
+VU745;18/6/2026;7:55 PM;1:55 AM;245.0;Caracas;Santiago;6h;Boeing 747;195
+VU746;19/7/2026;8:02 PM;2:02 AM;246.0;Caracas;Santiago;6h;Airbus A320;196
+VU747;20/8/2026;9:09 PM;3:09 AM;247.0;Caracas;Santiago;6h;Embraer 190;197
+VU748;21/9/2026;5:16 AM;1:16 PM;278.0;Caracas;Montevideo;8h;Boeing 737;198
+VU749;22/10/2026;6:23 AM;2:23 PM;279.0;Caracas;Montevideo;8h;Boeing 747;199
+VU750;23/11/2026;7:30 AM;3:30 PM;270.0;Caracas;Montevideo;8h;Airbus A320;150
+VU751;24/12/2026;8:37 AM;5:37 PM;286.0;Caracas;São Paulo;9h;Embraer 190;151
+VU752;25/2/2026;9:44 AM;6:44 PM;287.0;Caracas;São Paulo;9h;Boeing 737;152
+VU753;26/3/2026;10:51 AM;7:51 PM;288.0;Caracas;São Paulo;9h;Boeing 747;153
+VU754;27/1/2026;11:58 AM;2:58 PM;319.0;Caracas;Ciudad de México;3h;Airbus A320;154
+VU755;28/2/2026;12:05 PM;3:05 PM;320.0;Caracas;Ciudad de México;3h;Embraer 190;155
+VU756;1/3/2026;1:12 PM;4:12 PM;321.0;Caracas;Ciudad de México;3h;Boeing 737;156
+VU757;2/1/2026;2:19 PM;6:19 PM;337.0;Caracas;Cancún;4h;Boeing 747;157
+VU758;3/2/2026;3:26 PM;7:26 PM;338.0;Caracas;Cancún;4h;Airbus A320;158
+VU759;4/3/2026;4:33 PM;8:33 PM;339.0;Caracas;Cancún;4h;Embraer 190;159
+VU760;5/1/2026;5:40 PM;11:40 PM;360.0;Caracas;Orlando;6h;Boeing 737;160
+VU761;6/2/2026;6:47 PM;12:47 AM;361.0;Caracas;Orlando;6h;Boeing 747;161
+VU762;7/3/2026;7:54 PM;1:54 AM;362.0;Caracas;Orlando;6h;Airbus A320;162
+VU763;8/4/2026;8:01 PM;3:01 AM;378.0;Caracas;New York;7h;Embraer 190;163
+VU764;9/5/2026;9:08 PM;4:08 AM;379.0;Caracas;New York;7h;Boeing 737;164
+VU765;10/6/2026;5:15 AM;12:15 PM;380.0;Caracas;New York;7h;Boeing 747;165
+VU766;11/7/2026;6:22 AM;3:22 PM;411.0;Caracas;Madrid;9h;Airbus A320;166
+VU767;12/8/2026;7:29 AM;4:29 PM;412.0;Caracas;Madrid;9h;Embraer 190;167
+VU768;13/9/2026;8:36 AM;5:36 PM;413.0;Caracas;Madrid;9h;Boeing 737;168
+VU769;14/10/2026;9:43 AM;11:43 AM;429.0;Caracas;Barcelona;2h;Boeing 747;169
+VU770;15/11/2026;10:50 AM;12:50 PM;420.0;Caracas;Barcelona;2h;Airbus A320;170
+VU771;16/12/2026;11:57 AM;1:57 PM;421.0;Caracas;Barcelona;2h;Embraer 190;171
+VU772;17/2/2026;12:04 PM;4:04 PM;452.0;Caracas;Ámsterdam;4h;Boeing 737;172
+VU773;18/3/2026;1:11 PM;5:11 PM;453.0;Caracas;Ámsterdam;4h;Boeing 747;173
+VU774;19/1/2026;2:18 PM;6:18 PM;454.0;Caracas;Ámsterdam;4h;Airbus A320;174
+VU775;20/2/2026;3:25 PM;8:25 PM;470.0;Caracas;Toronto;5h;Embraer 190;175
+VU776;21/3/2026;4:32 PM;9:32 PM;471.0;Caracas;Toronto;5h;Boeing 737;176
+VU777;22/1/2026;5:39 PM;10:39 PM;472.0;Caracas;Toronto;5h;Boeing 747;177
